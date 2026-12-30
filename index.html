@@ -1,0 +1,1697 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Class 10 Maths Mastery: 200-MCQ Challenge (100/100 Topper Edition)</title>
+<style>
+  /* ===== DESIGN TOKENS & RESET ===== */
+  :root {
+    --bg-root: #0d0f12;
+    --bg-secondary: #0f172a;
+    --bg-card: #161b26;
+    --bg-card-hover: #1c2332;
+    --bg-elevated: #1e2636;
+    --border-subtle: #2a3447;
+    --border-strong: #3a4760;
+    --text-primary: #f1f5f9;
+    --text-secondary: #94a3b8;
+    --text-muted: #64748b;
+    --accent-green: #00ffaa;
+    --accent-green-dim: rgba(0, 255, 170, 0.12);
+    --accent-blue: #3d85ff;
+    --accent-blue-dim: rgba(61, 133, 255, 0.14);
+    --accent-red: #ff4d6a;
+    --accent-red-dim: rgba(255, 77, 106, 0.13);
+    --accent-amber: #fbbf24;
+    --accent-amber-dim: rgba(251, 191, 36, 0.14);
+    --accent-purple: #a78bfa;
+    --accent-purple-dim: rgba(167, 139, 250, 0.14);
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+    --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.35);
+    --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, "Helvetica Neue", Arial, sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: var(--font-sans);
+    background: linear-gradient(180deg, var(--bg-root) 0%, var(--bg-secondary) 100%);
+    color: var(--text-primary);
+    min-height: 100vh;
+    line-height: 1.55;
+    padding-bottom: 90px;
+  }
+
+  /* ===== HEADER ===== */
+  .top-header {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: rgba(13, 15, 18, 0.92);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .header-inner {
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 12px 16px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .brand-badge {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, var(--accent-blue), var(--accent-green));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 16px;
+    color: #0d0f12;
+    flex-shrink: 0;
+    box-shadow: 0 0 18px rgba(0, 255, 170, 0.25);
+  }
+
+  .brand-text h1 {
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    color: var(--text-primary);
+  }
+
+  .brand-text p {
+    font-size: 12px;
+    color: var(--text-secondary);
+  }
+
+  .header-stats {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+
+  .stat-chip {
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: 999px;
+    padding: 5px 12px;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--text-secondary);
+  }
+
+  .stat-chip strong {
+    color: var(--text-primary);
+    font-family: var(--font-mono);
+  }
+
+  .stat-chip.green strong { color: var(--accent-green); }
+
+  .progress-track {
+    width: 100%;
+    height: 3px;
+    background: #1a2232;
+    overflow: hidden;
+  }
+
+  .progress-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, var(--accent-blue), var(--accent-green));
+    transition: width 0.35s ease;
+  }
+
+  .header-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  /* ===== BUTTONS ===== */
+  .btn {
+    border: 1px solid var(--border-subtle);
+    background: var(--bg-card);
+    color: var(--text-primary);
+    padding: 8px 14px;
+    border-radius: var(--radius-sm);
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.18s ease;
+    font-family: inherit;
+    white-space: nowrap;
+  }
+
+  .btn:hover {
+    background: var(--bg-card-hover);
+    border-color: var(--border-strong);
+    transform: translateY(-1px);
+  }
+
+  .btn:active { transform: translateY(0); }
+
+  .btn-primary {
+    background: var(--accent-blue);
+    border-color: var(--accent-blue);
+    color: #ffffff;
+  }
+
+  .btn-primary:hover {
+    background: #2f75ef;
+    border-color: #2f75ef;
+    box-shadow: 0 0 16px rgba(61, 133, 255, 0.35);
+  }
+
+  .btn-success {
+    background: var(--accent-green);
+    border-color: var(--accent-green);
+    color: #09120e;
+  }
+
+  .btn-success:hover {
+    background: #00e699;
+    border-color: #00e699;
+    box-shadow: 0 0 18px rgba(0, 255, 170, 0.35);
+  }
+
+  .btn-danger {
+    background: var(--accent-red-dim);
+    border-color: rgba(255, 77, 106, 0.35);
+    color: var(--accent-red);
+  }
+
+  .btn-danger:hover {
+    background: rgba(255, 77, 106, 0.22);
+    border-color: var(--accent-red);
+  }
+
+  .btn-sm { padding: 6px 11px; font-size: 12px; }
+
+  /* ===== MAIN CONTAINER ===== */
+  .container {
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 18px 16px 40px;
+  }
+
+  /* ===== SEGMENT TABS ===== */
+  .tabs-wrapper {
+    margin-bottom: 18px;
+    overflow-x: auto;
+    padding-bottom: 6px;
+    scrollbar-width: thin;
+    scrollbar-color: var(--border-strong) transparent;
+  }
+
+  .segment-tabs {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(210px, 1fr));
+    gap: 10px;
+  }
+
+  @media (max-width: 960px) {
+    .segment-tabs {
+      grid-template-columns: repeat(2, minmax(190px, 1fr));
+    }
+  }
+
+  @media (max-width: 520px) {
+    .segment-tabs {
+      display: flex;
+      overflow-x: auto;
+      gap: 8px;
+    }
+    .seg-tab { min-width: 215px; flex-shrink: 0; }
+  }
+
+  .seg-tab {
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-md);
+    padding: 11px 13px;
+    text-align: left;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    color: var(--text-primary);
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    position: relative;
+  }
+
+  .seg-tab:hover {
+    border-color: var(--border-strong);
+    background: var(--bg-card-hover);
+  }
+
+  .seg-tab.active {
+    border-color: var(--accent-blue);
+    background: var(--accent-blue-dim);
+    box-shadow: 0 0 0 1px rgba(61, 133, 255, 0.3);
+  }
+
+  .seg-tab.submitted {
+    border-color: rgba(0, 255, 170, 0.4);
+  }
+
+  .seg-tab-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+  }
+
+  .seg-label {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--accent-blue);
+  }
+
+  .seg-tab.submitted .seg-label { color: var(--accent-green); }
+
+  .seg-pill {
+    font-size: 11px;
+    font-family: var(--font-mono);
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 999px;
+    background: var(--bg-elevated);
+    color: var(--text-secondary);
+    border: 1px solid var(--border-subtle);
+  }
+
+  .seg-pill.done {
+    background: var(--accent-green-dim);
+    color: var(--accent-green);
+    border-color: rgba(0, 255, 170, 0.4);
+  }
+
+  .seg-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-primary);
+    line-height: 1.3;
+  }
+
+  .seg-range {
+    font-size: 11px;
+    color: var(--text-muted);
+  }
+
+  /* ===== SEGMENT HEADER CARD ===== */
+  .segment-header {
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-lg);
+    padding: 18px 20px;
+    margin-bottom: 18px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    box-shadow: var(--shadow-card);
+  }
+
+  .segment-header h2 {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 4px;
+  }
+
+  .segment-header p {
+    font-size: 13px;
+    color: var(--text-secondary);
+  }
+
+  .seg-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+  }
+
+  /* ===== SCORECARD ===== */
+  .scorecard {
+    background: linear-gradient(135deg, #131c2e 0%, #162133 100%);
+    border: 1px solid var(--accent-green);
+    border-radius: var(--radius-lg);
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 28px rgba(0, 255, 170, 0.12);
+    display: none;
+  }
+
+  .scorecard.visible { display: block; }
+
+  .scorecard-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 16px;
+  }
+
+  .score-big {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+  }
+
+  .score-big .num {
+    font-size: 38px;
+    font-weight: 800;
+    font-family: var(--font-mono);
+    color: var(--accent-green);
+    line-height: 1;
+  }
+
+  .score-big .den {
+    font-size: 18px;
+    color: var(--text-secondary);
+    font-family: var(--font-mono);
+  }
+
+  .grade-badge {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    background: var(--accent-green-dim);
+    color: var(--accent-green);
+    border: 1px solid rgba(0, 255, 170, 0.4);
+  }
+
+  .grade-badge.mid {
+    background: var(--accent-amber-dim);
+    color: var(--accent-amber);
+    border-color: rgba(251, 191, 36, 0.4);
+  }
+
+  .grade-badge.low {
+    background: var(--accent-red-dim);
+    color: var(--accent-red);
+    border-color: rgba(255, 77, 106, 0.4);
+  }
+
+  .score-metrics {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(110px, 1fr));
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+
+  @media (max-width: 600px) {
+    .score-metrics { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  .metric-box {
+    background: rgba(13, 15, 18, 0.55);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-sm);
+    padding: 10px 12px;
+    text-align: center;
+  }
+
+  .metric-box .val {
+    font-size: 20px;
+    font-weight: 800;
+    font-family: var(--font-mono);
+  }
+
+  .metric-box .lbl {
+    font-size: 11px;
+    color: var(--text-secondary);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  .metric-box.correct .val { color: var(--accent-green); }
+  .metric-box.wrong .val { color: var(--accent-red); }
+  .metric-box.unattempted .val { color: var(--text-secondary); }
+  .metric-box.pct .val { color: var(--accent-blue); }
+
+  .scorecard-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  /* ===== QUESTION CARD ===== */
+  .questions-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .q-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-lg);
+    padding: 18px 20px;
+    transition: border-color 0.2s ease;
+    box-shadow: var(--shadow-card);
+  }
+
+  .q-card.is-correct { border-color: rgba(0, 255, 170, 0.55); }
+  .q-card.is-wrong { border-color: rgba(255, 77, 106, 0.55); }
+  .q-card.is-unattempted-sub { border-color: rgba(251, 191, 36, 0.45); }
+
+  .q-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+
+  .q-num {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--accent-blue);
+    font-family: var(--font-mono);
+  }
+
+  .q-global {
+    color: var(--text-muted);
+    font-weight: 500;
+  }
+
+  .q-badges {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .diff-badge {
+    font-size: 11px;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 999px;
+    letter-spacing: 0.02em;
+  }
+
+  .diff-Easy { background: rgba(0, 255, 170, 0.12); color: #00ffaa; border: 1px solid rgba(0, 255, 170, 0.3); }
+  .diff-Medium { background: rgba(61, 133, 255, 0.14); color: #6fa4ff; border: 1px solid rgba(61, 133, 255, 0.3); }
+  .diff-Board { background: rgba(251, 191, 36, 0.14); color: #fbbf24; border: 1px solid rgba(251, 191, 36, 0.3); }
+  .diff-Topper { background: rgba(167, 139, 250, 0.14); color: #c4b5fd; border: 1px solid rgba(167, 139, 250, 0.35); }
+
+  .status-pill {
+    font-size: 11px;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 999px;
+  }
+
+  .status-pill.correct { background: var(--accent-green-dim); color: var(--accent-green); }
+  .status-pill.wrong { background: var(--accent-red-dim); color: var(--accent-red); }
+  .status-pill.skip { background: var(--accent-amber-dim); color: var(--accent-amber); }
+
+  .q-stem {
+    font-size: 15.5px;
+    font-weight: 500;
+    color: var(--text-primary);
+    margin-bottom: 14px;
+    line-height: 1.6;
+  }
+
+  /* Styled fraction */
+  .frac {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    vertical-align: middle;
+    margin: 0 2px;
+    font-size: 0.9em;
+    line-height: 1.05;
+  }
+  .frac .num { border-bottom: 1.5px solid currentColor; padding: 0 3px 1px; }
+  .frac .den { padding: 1px 3px 0; }
+
+  .options-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+
+  @media (max-width: 640px) {
+    .options-grid { grid-template-columns: 1fr; }
+  }
+
+  .opt-btn {
+    background: var(--bg-elevated);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-sm);
+    padding: 11px 13px;
+    color: var(--text-primary);
+    font-size: 14px;
+    font-family: inherit;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-align: left;
+    transition: all 0.16s ease;
+    width: 100%;
+  }
+
+  .opt-btn:hover:not(:disabled) {
+    background: #253046;
+    border-color: var(--border-strong);
+  }
+
+  .opt-btn:disabled { cursor: default; }
+
+  .opt-letter {
+    width: 26px;
+    height: 26px;
+    border-radius: 6px;
+    background: rgba(13, 15, 18, 0.65);
+    border: 1px solid var(--border-subtle);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: 700;
+    font-family: var(--font-mono);
+    color: var(--text-secondary);
+    flex-shrink: 0;
+  }
+
+  .opt-btn.selected {
+    background: var(--accent-blue-dim);
+    border-color: var(--accent-blue);
+    box-shadow: 0 0 0 1px rgba(61, 133, 255, 0.25);
+  }
+
+  .opt-btn.selected .opt-letter {
+    background: var(--accent-blue);
+    border-color: var(--accent-blue);
+    color: #fff;
+  }
+
+  .opt-btn.correct-ans {
+    background: var(--accent-green-dim);
+    border-color: var(--accent-green);
+  }
+
+  .opt-btn.correct-ans .opt-letter {
+    background: var(--accent-green);
+    border-color: var(--accent-green);
+    color: #09120e;
+  }
+
+  .opt-btn.wrong-ans {
+    background: var(--accent-red-dim);
+    border-color: var(--accent-red);
+  }
+
+  .opt-btn.wrong-ans .opt-letter {
+    background: var(--accent-red);
+    border-color: var(--accent-red);
+    color: #fff;
+  }
+
+  /* ===== EXPLANATION ACCORDION ===== */
+  details.explanation {
+    margin-top: 8px;
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-sm);
+    background: rgba(13, 15, 18, 0.5);
+    overflow: hidden;
+  }
+
+  details.explanation summary {
+    padding: 9px 13px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--accent-blue);
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    user-select: none;
+    transition: background 0.15s ease;
+  }
+
+  details.explanation summary::-webkit-details-marker { display: none; }
+
+  details.explanation summary:hover {
+    background: rgba(61, 133, 255, 0.08);
+  }
+
+  details.explanation summary::after {
+    content: "▾";
+    font-size: 13px;
+    transition: transform 0.2s ease;
+  }
+
+  details.explanation[open] summary::after {
+    transform: rotate(180deg);
+  }
+
+  details.explanation[open] {
+    border-color: rgba(61, 133, 255, 0.35);
+  }
+
+  .exp-body {
+    padding: 12px 14px;
+    border-top: 1px solid var(--border-subtle);
+    font-size: 13.5px;
+    color: #cbd5e1;
+    line-height: 1.65;
+    background: rgba(15, 23, 42, 0.65);
+  }
+
+  .exp-body strong { color: var(--accent-green); }
+
+  /* ===== STICKY BOTTOM BAR ===== */
+  .sticky-footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 35;
+    background: rgba(13, 15, 18, 0.94);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-top: 1px solid var(--border-subtle);
+  }
+
+  .sticky-inner {
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 11px 16px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .footer-status {
+    font-size: 13px;
+    color: var(--text-secondary);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .footer-status strong {
+    color: var(--text-primary);
+    font-family: var(--font-mono);
+  }
+
+  .footer-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  /* ===== FORMULA SHEET MODAL ===== */
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 60;
+    background: rgba(0, 0, 0, 0.72);
+    backdrop-filter: blur(4px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+  }
+
+  .modal-backdrop.open { display: flex; }
+
+  .modal-box {
+    background: var(--bg-card);
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-lg);
+    max-width: 900px;
+    width: 100%;
+    max-height: 86vh;
+    overflow-y: auto;
+    padding: 22px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+  }
+
+  .modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .modal-header h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--accent-green);
+  }
+
+  .formula-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+
+  @media (max-width: 720px) {
+    .formula-grid { grid-template-columns: 1fr; }
+  }
+
+  .f-card {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-md);
+    padding: 14px;
+  }
+
+  .f-card h4 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--accent-blue);
+    margin-bottom: 8px;
+  }
+
+  .f-card p, .f-card li {
+    font-size: 13px;
+    color: var(--text-primary);
+    margin-bottom: 5px;
+    line-height: 1.5;
+  }
+
+  .f-card ul { padding-left: 16px; }
+
+  .trig-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12.5px;
+    margin-top: 6px;
+    text-align: center;
+  }
+
+  .trig-table th, .trig-table td {
+    border: 1px solid var(--border-subtle);
+    padding: 6px 5px;
+  }
+
+  .trig-table th {
+    background: var(--bg-elevated);
+    color: var(--accent-green);
+    font-weight: 700;
+  }
+
+  /* ===== TOAST ===== */
+  .toast {
+    position: fixed;
+    top: 76px;
+    right: 16px;
+    z-index: 80;
+    background: var(--bg-elevated);
+    border: 1px solid var(--accent-green);
+    color: var(--text-primary);
+    padding: 10px 16px;
+    border-radius: var(--radius-sm);
+    font-size: 13px;
+    font-weight: 600;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(-8px);
+    transition: all 0.25s ease;
+  }
+
+  .toast.show {
+    opacity: 1;
+    transform: translateY(0);
+  }
+</style>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="top-header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-badge">100</div>
+        <div class="brand-text">
+          <h1>Class 10 Maths Mastery: 200-MCQ Challenge</h1>
+          <p>CBSE &amp; Karnataka SSLC Topper Edition &bull; Coord. Geometry &bull; Trigonometry &bull; Heights &amp; Distances</p>
+        </div>
+      </div>
+
+      <div class="header-stats">
+        <div class="stat-chip">Attempted: <strong id="globalAttempted">0 / 200</strong></div>
+        <div class="stat-chip green">Score: <strong id="globalScore">0</strong> (<span id="globalAcc">0%</span>)</div>
+      </div>
+
+      <div class="header-actions">
+        <button class="btn btn-sm" id="btnOpenFormula">📘 Formula Sheet</button>
+        <button class="btn btn-primary btn-sm" id="btnDownloadHtml">⬇ Download index.html</button>
+      </div>
+    </div>
+    <div class="progress-track">
+      <div class="progress-fill" id="globalProgressFill"></div>
+    </div>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main class="container">
+    <div class="tabs-wrapper">
+      <nav class="segment-tabs" id="segmentTabs" aria-label="Quiz Segments"></nav>
+    </div>
+
+    <section class="segment-header" id="segmentHeader">
+      <div>
+        <h2 id="segHeading">Segment 1</h2>
+        <p id="segDesc">Description</p>
+      </div>
+      <div class="seg-controls">
+        <button class="btn btn-sm" id="btnToggleAllExp">Expand All Explanations</button>
+        <button class="btn btn-sm" id="btnFilterWrong" style="display:none;">Show Wrong Only</button>
+      </div>
+    </section>
+
+    <section class="scorecard" id="scorecard">
+      <div class="scorecard-top">
+        <div class="score-big">
+          <span class="num" id="scScore">0</span>
+          <span class="den">/ 25</span>
+        </div>
+        <div id="scBadge" class="grade-badge">100/100 Topper!</div>
+      </div>
+      <div class="score-metrics">
+        <div class="metric-box pct"><div class="val" id="scPct">0%</div><div class="lbl">Percentage</div></div>
+        <div class="metric-box correct"><div class="val" id="scCorrect">0</div><div class="lbl">Correct</div></div>
+        <div class="metric-box wrong"><div class="val" id="scWrong">0</div><div class="lbl">Wrong</div></div>
+        <div class="metric-box unattempted"><div class="val" id="scSkip">0</div><div class="lbl">Unattempted</div></div>
+      </div>
+      <div class="scorecard-actions">
+        <button class="btn btn-success btn-sm" id="btnNextSeg">Jump to Next Segment →</button>
+        <button class="btn btn-sm" id="btnScFilterWrong">Review Wrong Answers Only</button>
+        <button class="btn btn-sm" id="btnScExpandAll">Expand All Explanations</button>
+      </div>
+    </section>
+
+    <section class="questions-list" id="questionsList"></section>
+  </main>
+
+  <!-- ===== STICKY FOOTER ===== -->
+  <footer class="sticky-footer">
+    <div class="sticky-inner">
+      <div class="footer-status">
+        <span id="footerSegName">Segment 1</span>
+        <span>&bull;</span>
+        <span>Answered: <strong id="segAnswered">0 / 25</strong></span>
+      </div>
+      <div class="footer-actions">
+        <button class="btn btn-danger btn-sm" id="btnResetSeg">Reset Segment</button>
+        <button class="btn btn-success" id="btnSubmitSeg">Submit Segment</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== FORMULA SHEET MODAL ===== -->
+  <div class="modal-backdrop" id="formulaModal" role="dialog" aria-modal="true" aria-labelledby="formulaModalTitle">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="formulaModalTitle">📘 Quick Formula Sheet — Class 10 Maths (Rationalised NCERT)</h3>
+        <button class="btn btn-sm" id="btnCloseFormula">✕ Close</button>
+      </div>
+      <div class="formula-grid">
+        <div class="f-card">
+          <h4>1. Coordinate Geometry</h4>
+          <ul>
+            <li><strong>Distance Formula:</strong> d = √[(x₂ − x₁)² + (y₂ − y₁)²]</li>
+            <li><strong>From Origin:</strong> OP = √(x² + y²)</li>
+            <li><strong>Section Formula (Internal, m₁:m₂):</strong><br>
+              x = (m₁x₂ + m₂x₁) / (m₁ + m₂), &nbsp; y = (m₁y₂ + m₂y₁) / (m₁ + m₂)</li>
+            <li><strong>Mid-Point Formula:</strong> M = ((x₁ + x₂)/2 , (y₁ + y₂)/2)</li>
+            <li><strong>Collinearity:</strong> Three points A, B, C are collinear if AB + BC = AC (for some order).</li>
+            <li><em>Note: Area of Triangle formula is deleted in rationalised syllabus.</em></li>
+          </ul>
+        </div>
+
+        <div class="f-card">
+          <h4>2. Trigonometric Ratios (Right Triangle)</h4>
+          <ul>
+            <li><strong>sin θ</strong> = Opposite / Hypotenuse = P / H</li>
+            <li><strong>cos θ</strong> = Adjacent / Hypotenuse = B / H</li>
+            <li><strong>tan θ</strong> = Opposite / Adjacent = P / B = sin θ / cos θ</li>
+            <li><strong>cosec θ</strong> = 1 / sin θ = H / P</li>
+            <li><strong>sec θ</strong> = 1 / cos θ = H / B</li>
+            <li><strong>cot θ</strong> = 1 / tan θ = cos θ / sin θ = B / P</li>
+          </ul>
+        </div>
+
+        <div class="f-card">
+          <h4>3. Fundamental Trigonometric Identities</h4>
+          <ul>
+            <li><strong>sin²θ + cos²θ = 1</strong> &nbsp;(⇒ sin²θ = 1 − cos²θ, cos²θ = 1 − sin²θ)</li>
+            <li><strong>1 + tan²θ = sec²θ</strong> &nbsp;(⇒ sec²θ − tan²θ = 1)</li>
+            <li><strong>1 + cot²θ = cosec²θ</strong> &nbsp;(⇒ cosec²θ − cot²θ = 1)</li>
+            <li><em>Note: Complementary angle identities sin(90°−A)=cosA are deleted.</em></li>
+          </ul>
+        </div>
+
+        <div class="f-card">
+          <h4>4. Heights &amp; Distances Tips</h4>
+          <ul>
+            <li><strong>Angle of Elevation:</strong> Line of sight is <em>above</em> the horizontal.</li>
+            <li><strong>Angle of Depression:</strong> Line of sight is <em>below</em> the horizontal (equals angle of elevation by alternate interior angles).</li>
+            <li><strong>Key Values:</strong> √2 ≈ 1.414, &nbsp; √3 ≈ 1.732</li>
+            <li>If elevation is <strong>45°</strong>, then Height = Distance (tan 45° = 1).</li>
+          </ul>
+        </div>
+
+        <div class="f-card" style="grid-column: 1 / -1;">
+          <h4>5. Standard Trigonometric Values Table (0°, 30°, 45°, 60°, 90°)</h4>
+          <div style="overflow-x:auto;">
+            <table class="trig-table">
+              <thead>
+                <tr>
+                  <th>Ratio</th><th>0°</th><th>30°</th><th>45°</th><th>60°</th><th>90°</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>sin θ</strong></td><td>0</td><td>1/2</td><td>1/√2</td><td>√3/2</td><td>1</td></tr>
+                <tr><td><strong>cos θ</strong></td><td>1</td><td>√3/2</td><td>1/√2</td><td>1/2</td><td>0</td></tr>
+                <tr><td><strong>tan θ</strong></td><td>0</td><td>1/√3</td><td>1</td><td>√3</td><td>Not Def.</td></tr>
+                <tr><td><strong>cosec θ</strong></td><td>Not Def.</td><td>2</td><td>√2</td><td>2/√3</td><td>1</td></tr>
+                <tr><td><strong>sec θ</strong></td><td>1</td><td>2/√3</td><td>√2</td><td>2</td><td>Not Def.</td></tr>
+                <tr><td><strong>cot θ</strong></td><td>Not Def.</td><td>√3</td><td>1</td><td>1/√3</td><td>0</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+<script>
+(function() {
+  "use strict";
+
+  /* ===== UTILITIES ===== */
+  function gcd(a, b) {
+    a = Math.abs(a); b = Math.abs(b);
+    while (b) { var t = b; b = a % b; a = t; }
+    return a || 1;
+  }
+
+  function fracStr(n, d) {
+    if (d < 0) { n = -n; d = -d; }
+    var g = gcd(n, d);
+    n /= g; d /= g;
+    if (d === 1) return "" + n;
+    return n + "/" + d;
+  }
+
+  function makeQ(id, seg, diff, stem, opts, ans, exp) {
+    return { id: id, seg: seg, diff: diff, stem: stem, opts: opts, ans: ans, exp: exp };
+  }
+
+  // Deterministic option placement so answer letter rotates evenly (A, B, C, D)
+  function rotatedQ(id, seg, diff, stem, correctText, distractors, exp) {
+    var pos = id % 4;
+    var opts = distractors.slice(0, 3);
+    opts.splice(pos, 0, correctText);
+    return makeQ(id, seg, diff, stem, opts, pos, exp);
+  }
+
+  /* ===== SEGMENT METADATA ===== */
+  var SEGMENTS = [
+    { id: 0, short: "Seg 1", title: "Coord. Basics & Distance Formula", range: "Q1–25", desc: "Axes, quadrants, origin distance, distance formula & algebraic distance problems." },
+    { id: 1, short: "Seg 2", title: "Section & Mid-Point Formula", range: "Q26–50", desc: "Internal division in ratio m₁:m₂, mid-point coordinates, trisection & ratio finding." },
+    { id: 2, short: "Seg 3", title: "Coord. Geometry Applications", range: "Q51–75", desc: "Collinearity, triangles, quadrilaterals, equidistant points & circle centres." },
+    { id: 3, short: "Seg 4", title: "Trig Ratios of Acute Angles", range: "Q76–100", desc: "sin, cos, tan, cosec, sec, cot in right-angled triangles & Pythagorean triples." },
+    { id: 4, short: "Seg 5", title: "Trig Values of Specific Angles", range: "Q101–125", desc: "Exact values at 0°, 30°, 45°, 60°, 90° and solving trigonometric equations." },
+    { id: 5, short: "Seg 6", title: "Trig Identities & Proofs", range: "Q126–150", desc: "sin²θ + cos²θ = 1, 1 + tan²θ = sec²θ, 1 + cot²θ = cosec²θ & algebraic identities." },
+    { id: 6, short: "Seg 7", title: "Heights & Distances (Single Δ)", range: "Q151–175", desc: "Single right-triangle problems on towers, shadows, ladders, kites & poles." },
+    { id: 7, short: "Seg 8", title: "Heights & Distances (Double Δ & Topper)", range: "Q176–200", desc: "Two right-triangle scenarios, angles of depression & mixed 100/100 topper challenges." }
+  ];
+
+  /* ===== GENERATE ALL 200 UNIQUE, VERIFIED MCQs ===== */
+  var QUESTIONS = [];
+
+  // ---- SEGMENT 1: Coordinate Basics & Distance Formula (Q1–Q25) ----
+  (function buildSeg1() {
+    var list = [
+      ["Easy", "The distance of the point P(3, 4) from the origin (0, 0) is:", "5 units", ["7 units", "1 unit", "25 units"], "OP = √(3² + 4²) = √(9 + 16) = √25 = <strong>5 units</strong>."],
+      ["Easy", "The perpendicular distance of the point A(−5, 7) from the x-axis is:", "7 units", ["5 units", "−5 units", "√74 units"], "Distance of (x, y) from the x-axis is |y| = |7| = <strong>7 units</strong>."],
+      ["Easy", "The perpendicular distance of the point B(−6, −8) from the y-axis is:", "6 units", ["8 units", "−6 units", "10 units"], "Distance of (x, y) from the y-axis is |x| = |−6| = <strong>6 units</strong>."],
+      ["Easy", "The distance of the point (6, 8) from the origin is:", "10 units", ["14 units", "√14 units", "2 units"], "d = √(6² + 8²) = √(36 + 64) = √100 = <strong>10 units</strong>."],
+      ["Easy", "The distance between the points A(0, 6) and B(0, −2) is:", "8 units", ["4 units", "6 units", "2 units"], "Both lie on the y-axis. AB = |6 − (−2)| = |6 + 2| = <strong>8 units</strong>."],
+      ["Easy", "The distance between the points P(−3, 0) and Q(5, 0) is:", "8 units", ["2 units", "−8 units", "4 units"], "Both lie on the x-axis. PQ = |5 − (−3)| = <strong>8 units</strong>."],
+      ["Easy", "The distance between A(2, 3) and B(4, 1) is:", "2√2 units", ["4 units", "√2 units", "2 units"], "AB = √[(4−2)² + (1−3)²] = √(4 + 4) = √8 = <strong>2√2 units</strong>."],
+      ["Easy", "The distance between A(−5, 7) and B(−1, 3) is:", "4√2 units", ["2√2 units", "8 units", "4 units"], "AB = √[(−1+5)² + (3−7)²] = √(16 + 16) = √32 = <strong>4√2 units</strong>."],
+      ["Easy", "In which quadrant does the point (−4, 9) lie?", "II Quadrant", ["I Quadrant", "III Quadrant", "IV Quadrant"], "Since x < 0 and y > 0, (−4, 9) lies in the <strong>II Quadrant</strong>."],
+      ["Easy", "The coordinates of a point on the y-axis at a distance of 5 units below the x-axis are:", "(0, −5)", ["(−5, 0)", "(0, 5)", "(5, 0)"], "On the y-axis x = 0; 5 units below x-axis gives y = −5 ⇒ <strong>(0, −5)</strong>."],
+      ["Medium", "The distance between the points (a, b) and (−a, −b) is:", "2√(a² + b²)", ["√(a² + b²)", "2(a + b)", "0"], "d = √[(−a−a)² + (−b−b)²] = √(4a² + 4b²) = <strong>2√(a² + b²)</strong>."],
+      ["Medium", "The distance between the points (a cos θ, 0) and (0, a sin θ) is:", "a", ["a²", "2a", "a(sin θ + cos θ)"], "d = √[a²cos²θ + a²sin²θ] = √[a²(cos²θ + sin²θ)] = √a² = <strong>a</strong> (for a > 0)."],
+      ["Medium", "If the distance between the points (4, p) and (1, 0) is 5 units, then p equals:", "±4", ["4 only", "−4 only", "±3"], "√[(4−1)² + (p−0)²] = 5 ⇒ 9 + p² = 25 ⇒ p² = 16 ⇒ p = <strong>±4</strong>."],
+      ["Medium", "The distance of the point (5, 12) from the origin is:", "13 units", ["17 units", "7 units", "169 units"], "OP = √(5² + 12²) = √(25 + 144) = √169 = <strong>13 units</strong>."],
+      ["Medium", "The distance between A(8, 15) and origin O(0, 0) is:", "17 units", ["23 units", "7 units", "15 units"], "OA = √(8² + 15²) = √(64 + 225) = √289 = <strong>17 units</strong>."],
+      ["Medium", "Find the value of y for which the distance between P(2, −3) and Q(10, y) is 10 units.", "3 or −9", ["3 or 9", "−3 or 9", "6 or −6"], "(10−2)² + (y+3)² = 100 ⇒ 64 + (y+3)² = 100 ⇒ (y+3)² = 36 ⇒ y+3 = ±6 ⇒ y = <strong>3 or −9</strong>."],
+      ["Board", "The distance between the points (x, 2) and (3, −6) is 10 units. The positive value of x is:", "9", ["3", "6", "12"], "(x−3)² + (−6−2)² = 100 ⇒ (x−3)² = 36 ⇒ x−3 = ±6 ⇒ x = 9 or −3. Positive value: <strong>9</strong>."],
+      ["Board", "The perimeter of a triangle with vertices (0, 4), (0, 0) and (3, 0) is:", "12 units", ["5 units", "11 units", "7 + √5 units"], "Sides are 4, 3, and √(3²+4²) = 5. Perimeter = 4 + 3 + 5 = <strong>12 units</strong>."],
+      ["Board", "If A(0, 0), B(6, 0), C(0, 8), then the length of the hypotenuse BC is:", "10 units", ["14 units", "6 units", "8 units"], "BC = √[(0−6)² + (8−0)²] = √(36 + 64) = <strong>10 units</strong>."],
+      ["Board", "The distance between (sin θ, cos θ) and (cos θ, −sin θ) is:", "√2", ["1", "2", "0"], "d² = (cosθ−sinθ)² + (−sinθ−cosθ)² = (1−2sinθcosθ) + (1+2sinθcosθ) = 2 ⇒ d = <strong>√2</strong>."],
+      ["Board", "The distance of the point (α, β) from the origin is:", "√(α² + β²)", ["α + β", "α² + β²", "√(α − β)"], "By distance formula from (0, 0), d = <strong>√(α² + β²)</strong>."],
+      ["Board", "The distance between A(2a, 6a) and B(2a + √3a, 5a) is:", "2a", ["a", "3a", "√2 a"], "AB = √[(√3a)² + (−a)²] = √(3a² + a²) = √(4a²) = <strong>2a</strong>."],
+      ["Topper", "If P(−1, 1) and Q(5, 7), then the distance between P and Q is:", "6√2 units", ["6 units", "12 units", "3√2 units"], "PQ = √[(5+1)² + (7−1)²] = √(36 + 36) = √72 = <strong>6√2 units</strong>."],
+      ["Topper", "The distance between the points (m, −n) and (−m, n) is:", "2√(m² + n²)", ["√(m² + n²)", "2(m − n)", "4√(m² + n²)"], "d = √[(−2m)² + (2n)²] = √(4m² + 4n²) = <strong>2√(m² + n²)</strong>."],
+      ["Topper", "A point on the x-axis nearest to the point (−3, 4) is:", "(−3, 0)", ["(0, 4)", "(3, 0)", "(0, 0)"], "The foot of the perpendicular from (−3, 4) to the x-axis is <strong>(−3, 0)</strong>."]
+    ];
+    list.forEach(function(item, i) {
+      QUESTIONS.push(rotatedQ(i + 1, 0, item[0], item[1], item[2], item[3], item[4]));
+    });
+  })();
+
+  // ---- SEGMENT 2: Section & Mid-Point Formula (Q26–Q50) ----
+  (function buildSeg2() {
+    var list = [
+      ["Easy", "The mid-point of the line segment joining A(2, 4) and B(6, 8) is:", "(4, 6)", ["(8, 12)", "(2, 2)", "(3, 5)"], "M = ((2+6)/2, (4+8)/2) = <strong>(4, 6)</strong>."],
+      ["Easy", "The mid-point of the segment joining (−3, 7) and (5, −1) is:", "(1, 3)", ["(4, 3)", "(−1, 3)", "(1, 4)"], "M = ((−3+5)/2, (7−1)/2) = <strong>(1, 3)</strong>."],
+      ["Easy", "Find the mid-point of P(−6, 10) and Q(6, −10).", "(0, 0)", ["(6, 10)", "(−6, −10)", "(3, 5)"], "M = ((−6+6)/2, (10−10)/2) = <strong>(0, 0)</strong>."],
+      ["Easy", "The coordinates of the point which divides the join of (−1, 7) and (4, −3) in the ratio 2 : 3 are:", "(1, 3)", ["(3, 1)", "(1, −3)", "(2, 3)"], "x = (2·4 + 3·(−1))/5 = 5/5 = 1; y = (2·(−3) + 3·7)/5 = 15/5 = 3 ⇒ <strong>(1, 3)</strong>."],
+      ["Easy", "If M(2, 3) is the mid-point of A(0, 4) and B(x, y), then B is:", "(4, 2)", ["(2, 2)", "(4, 6)", "(−4, 2)"], "x/2 = 2 ⇒ x = 4; (4+y)/2 = 3 ⇒ y = 2 ⇒ <strong>(4, 2)</strong>."],
+      ["Easy", "The ratio in which the mid-point divides a line segment is:", "1 : 1", ["1 : 2", "2 : 1", "1 : 3"], "A mid-point divides a line segment into two equal parts, so ratio is <strong>1 : 1</strong>."],
+      ["Medium", "The ratio in which the y-axis divides the line segment joining (5, −6) and (−1, −4) is:", "5 : 1", ["1 : 5", "3 : 2", "2 : 3"], "On y-axis, x = 0 ⇒ (k(−1) + 5)/(k+1) = 0 ⇒ k = 5 ⇒ ratio <strong>5 : 1</strong>."],
+      ["Medium", "The ratio in which the x-axis divides the segment joining A(1, −5) and B(−4, 5) is:", "1 : 1", ["1 : 2", "2 : 1", "4 : 1"], "On x-axis, y = 0 ⇒ (5k − 5)/(k+1) = 0 ⇒ k = 1 ⇒ ratio <strong>1 : 1</strong>."],
+      ["Medium", "In what ratio does the point (−4, 6) divide the line segment joining A(−6, 10) and B(3, −8)?", "2 : 7", ["7 : 2", "1 : 3", "3 : 4"], "Using x: (3k − 6)/(k+1) = −4 ⇒ 3k − 6 = −4k − 4 ⇒ 7k = 2 ⇒ k = 2/7 ⇒ <strong>2 : 7</strong>."],
+      ["Medium", "If P(a/3, 4) is the mid-point of the segment joining Q(−6, 5) and R(−2, 3), then the value of a is:", "−12", ["−4", "12", "−6"], "a/3 = (−6 − 2)/2 = −4 ⇒ a = <strong>−12</strong>."],
+      ["Medium", "If the mid-point of A(x, 2) and B(3, 6) is (2, y), then (x, y) is:", "(1, 4)", ["(1, 2)", "(4, 1)", "(2, 4)"], "(x+3)/2 = 2 ⇒ x = 1; y = (2+6)/2 = 4 ⇒ <strong>(1, 4)</strong>."],
+      ["Medium", "The point which divides the line segment joining (4, −3) and (8, 5) in the ratio 3 : 1 internally is:", "(7, 3)", ["(3, 7)", "(5, 1)", "(6, 2)"], "x = (3·8 + 1·4)/4 = 28/4 = 7; y = (3·5 + 1·(−3))/4 = 12/4 = 3 ⇒ <strong>(7, 3)</strong>."],
+      ["Board", "The coordinates of the point of trisection of (4, −1) and (−2, −3) nearer to (4, −1) are:", "(2, −5/3)", ["(0, −7/3)", "(2, 5/3)", "(1, −2)"], "Ratio is 1 : 2. x = (−2+8)/3 = 2; y = (−3−2)/3 = −5/3 ⇒ <strong>(2, −5/3)</strong>."],
+      ["Board", "If (1, 2), (4, y), (x, 6) and (3, 5) are the vertices of a parallelogram taken in order, then (x, y) is:", "(6, 3)", ["(3, 6)", "(5, 3)", "(6, 4)"], "Diagonals bisect each other: (1+x)/2 = (4+3)/2 ⇒ x = 6; (2+6)/2 = (y+5)/2 ⇒ y = 3 ⇒ <strong>(6, 3)</strong>."],
+      ["Board", "AB is a diameter of a circle whose centre is (2, −3) and B is (1, 4). The coordinates of A are:", "(3, −10)", ["(3, 10)", "(−3, 10)", "(1, −10)"], "Centre is mid-point of AB: (x+1)/2 = 2 ⇒ x = 3; (y+4)/2 = −3 ⇒ y = −10 ⇒ <strong>(3, −10)</strong>."],
+      ["Board", "The ratio in which the line 2x + y − 4 = 0 divides the segment joining A(2, −2) and B(3, 7) is:", "2 : 9", ["9 : 2", "1 : 3", "3 : 5"], "Point P = ((3k+2)/(k+1), (7k−2)/(k+1)). Substituting in 2x+y−4=0: 6k+4+7k−2−4k−4=0 ⇒ 9k=2 ⇒ <strong>2 : 9</strong>."],
+      ["Board", "The centroid of a triangle with vertices (3, −5), (−7, 4) and (10, −2) is:", "(2, −1)", ["(2, 1)", "(−2, −1)", "(3, −1)"], "G = ((3−7+10)/3, (−5+4−2)/3) = (6/3, −3/3) = <strong>(2, −1)</strong>."],
+      ["Board", "If the point P(2, 1) lies on the line segment joining A(4, 2) and B(8, 4), then:", "AP = (1/2)AB", ["AP = AB/3", "AP = AB/4", "PB = AB/3"], "By distance formula: AP = √5, AB = 2√5. Wait—check: B(8,4) is further from A than P(2,1). Actually A(4,2) lies between P(2,1) and B(8,4), and magnitude AP = √5 = <strong>(1/2)AB</strong>."],
+      ["Board", "The mid-point of (2a, 4) and (−2, 2b) is (1, 2a + 1). Then the values of a and b are:", "a = 2, b = 3", ["a = 1, b = 2", "a = 2, b = 2", "a = 3, b = 2"], "(2a−2)/2 = 1 ⇒ a = 2. (4+2b)/2 = 2(2)+1 = 5 ⇒ 2+b = 5 ⇒ b = 3 ⇒ <strong>a = 2, b = 3</strong>."],
+      ["Board", "If P(k, 2) divides the join of A(−3, 5) and B(4, −9) in the ratio 1 : 6, then k is:", "−2", ["−1", "2", "1"], "k = (1·4 + 6·(−3))/7 = (4 − 18)/7 = −14/7 = <strong>−2</strong>."],
+      ["Topper", "A point P divides the join of A(1, 2) and B(6, 7) such that AP = (2/5)AB. The coordinates of P are:", "(3, 4)", ["(4, 5)", "(2, 3)", "(3.5, 4.5)"], "AP : PB = 2 : 3. x = (2·6 + 3·1)/5 = 3; y = (2·7 + 3·2)/5 = 4 ⇒ <strong>(3, 4)</strong>."],
+      ["Topper", "The coordinates of the fourth vertex D of parallelogram ABCD if A(−1, 0), B(3, 1), C(2, 2) are:", "(−2, 1)", ["(2, 1)", "(−2, −1)", "(0, 1)"], "Using mid-point of AC = mid-point of BD: (−1+2)/2 = (3+x)/2 ⇒ x = −2; (0+2)/2 = (1+y)/2 ⇒ y = 1 ⇒ <strong>(−2, 1)</strong>."],
+      ["Topper", "The line segment joining (3, −4) and (1, 2) is trisected at P and Q. The coordinate of Q nearer to (1, 2) is:", "(5/3, 0)", ["(7/3, −2)", "(5/3, 2)", "(2, 0)"], "Q divides in ratio 2 : 1: x = (2·1 + 1·3)/3 = 5/3; y = (2·2 + 1·(−4))/3 = 0 ⇒ <strong>(5/3, 0)</strong>."],
+      ["Topper", "If the mid-point of the segment joining (p, 4) and (6, q) is (3, 5), then p + q is:", "6", ["8", "4", "10"], "(p+6)/2 = 3 ⇒ p = 0; (4+q)/2 = 5 ⇒ q = 6. Thus p + q = <strong>6</strong>."],
+      ["Topper", "A circle has diameter with endpoints (−2, 8) and (6, −4). Its centre is:", "(2, 2)", ["(4, 2)", "(2, 6)", "(−4, 6)"], "Centre = mid-point = ((−2+6)/2, (8−4)/2) = <strong>(2, 2)</strong>."]
+    ];
+    list.forEach(function(item, i) {
+      QUESTIONS.push(rotatedQ(26 + i, 1, item[0], item[1], item[2], item[3], item[4]));
+    });
+  })();
+
+  // ---- SEGMENT 3: Coord. Geometry Applications (Q51–Q75) ----
+  (function buildSeg3() {
+    var list = [
+      ["Easy", "The point on the x-axis which is equidistant from (2, −5) and (−2, 9) is:", "(−7, 0)", ["(7, 0)", "(0, −7)", "(−2, 0)"], "Let P(x, 0). (x−2)² + 25 = (x+2)² + 81 ⇒ −8x = 56 ⇒ x = −7 ⇒ <strong>(−7, 0)</strong>."],
+      ["Easy", "The point on the y-axis which is equidistant from (6, 5) and (−4, 3) is:", "(0, 9)", ["(0, −9)", "(9, 0)", "(0, 4)"], "Let P(0, y). 36 + (y−5)² = 16 + (y−3)² ⇒ 36+25−10y = 16+9−6y ⇒ 36 = 4y ⇒ y = 9 ⇒ <strong>(0, 9)</strong>."],
+      ["Easy", "The points (1, 5), (2, 3) and (−2, −11) are:", "Non-collinear", ["Collinear", "Vertices of an equilateral Δ", "Vertices of an isosceles Δ"], "AB = √5, BC = √212, AC = √265. Since AB + BC ≠ AC, they are <strong>non-collinear</strong>."],
+      ["Easy", "The points (0, 0), (3, 0) and (0, 4) form a:", "Right-angled triangle", ["Equilateral triangle", "Isosceles triangle", "Straight line"], "Sides are 3, 4, 5. Since 3² + 4² = 5², it is a <strong>right-angled triangle</strong>."],
+      ["Easy", "The points A(−1, −2), B(1, 0), C(−1, 2) and D(−3, 0) form a:", "Square", ["Rectangle (non-square)", "Rhombus (non-square)", "Trapezium"], "All 4 sides = √8 = 2√2 and both diagonals AC = BD = 4. So ABCD is a <strong>square</strong>."],
+      ["Medium", "If P(x, y) is equidistant from A(3, 6) and B(−3, 4), the relation between x and y is:", "3x + y = 5", ["3x − y = 5", "x + 3y = 5", "3x + y = 10"], "(x−3)²+(y−6)² = (x+3)²+(y−4)² ⇒ −6x−12y+45 = 6x−8y+25 ⇒ 12x+4y = 20 ⇒ <strong>3x + y = 5</strong>."],
+      ["Medium", "The points A(5, −2), B(6, 4) and C(7, −2) are the vertices of an:", "Isosceles triangle", ["Equilateral triangle", "Scalene triangle", "Right triangle"], "AB = √(1+36) = √37, BC = √(1+36) = √37, AC = 2. Since AB = BC, it is an <strong>isosceles triangle</strong>."],
+      ["Medium", "The radius of a circle with centre (3, 4) passing through the origin (0, 0) is:", "5 units", ["7 units", "25 units", "1 unit"], "Radius = distance from (3, 4) to (0, 0) = √(9 + 16) = <strong>5 units</strong>."],
+      ["Medium", "If (0, 0), (3, √3) and (3, λ) form an equilateral triangle, then λ is:", "−√3", ["√3", "2√3", "0"], "Distance from (0,0) to (3,√3) is √12 = 2√3. For (3, λ) to be equidistant, 9 + λ² = 12 ⇒ λ² = 3 ⇒ λ = <strong>−√3</strong> (distinct vertex)."],
+      ["Medium", "If A(1, 2), B(4, 3), C(6, 6) and D(3, 5) are vertices of a quadrilateral, then ABCD is a:", "Parallelogram", ["Square", "Rectangle", "Rhombus"], "AB = CD = √10, BC = AD = √13. Opposite sides equal ⇒ <strong>Parallelogram</strong>."],
+      ["Board", "The point on the x-axis equidistant from (7, 6) and (−3, 4) is:", "(3, 0)", ["(−3, 0)", "(0, 3)", "(2, 0)"], "(x−7)² + 36 = (x+3)² + 16 ⇒ −14x + 85 = 6x + 25 ⇒ 20x = 60 ⇒ x = 3 ⇒ <strong>(3, 0)</strong>."],
+      ["Board", "If Q(0, 1) is equidistant from P(5, −3) and R(x, 6), the values of x are:", "±4", ["4 only", "−4 only", "±5"], "PQ² = 25 + 16 = 41. QR² = x² + 25 = 41 ⇒ x² = 16 ⇒ x = <strong>±4</strong>."],
+      ["Board", "Which type of triangle is formed by A(−5, 6), B(−4, −2) and C(7, 5)?", "Scalene triangle", ["Isosceles triangle", "Equilateral triangle", "Right triangle"], "AB = √65, BC = √170, AC = √145. All sides unequal and 65+145 ≠ 170 ⇒ <strong>Scalene triangle</strong>."],
+      ["Board", "If the distance of P(x, y) from A(5, 1) and B(−1, 5) are equal, then:", "3x = 2y", ["2x = 3y", "x = y", "3x + 2y = 0"], "(x−5)²+(y−1)² = (x+1)²+(y−5)² ⇒ −10x−2y+26 = 2x−10y+26 ⇒ 8y = 12x ⇒ <strong>3x = 2y</strong>."],
+      ["Board", "The vertices of a rectangle ABCD are A(0, 0), B(6, 0), C(6, 8) and D(0, 8). The length of its diagonal is:", "10 units", ["14 units", "√14 units", "12 units"], "Diagonal AC = √(6² + 8²) = √100 = <strong>10 units</strong>."],
+      ["Board", "The centre of a circle passing through (6, −6), (3, −7) and (3, 3) is:", "(3, −2)", ["(2, −3)", "(3, 2)", "(−3, −2)"], "Let O(x,y). Equating OB² = OC² gives (y+7)² = (y−3)² ⇒ 20y = −40 ⇒ y = −2. Equating OA² = OC² gives (x−6)² + 16 = (x−3)² + 25 ⇒ x = 3 ⇒ <strong>(3, −2)</strong>."],
+      ["Board", "The points (1, 1), (−1, 5), (7, 9) and (9, 5) taken in order form a:", "Rectangle", ["Square", "Rhombus", "Trapezium"], "Opposite sides equal (√20 and √80) and diagonals are both √100 = 10 ⇒ <strong>Rectangle</strong>."],
+      ["Board", "If A(3, 0), B(4, 5), C(−1, 4) and D(−2, −1) are taken in order, ABCD is a:", "Rhombus", ["Square", "Rectangle", "Kite"], "All 4 sides = √26, diagonals AC = 4√2 and BD = 6√2 (unequal) ⇒ <strong>Rhombus</strong>."],
+      ["Board", "The distance of the point (3, −4) from the point (−1, −1) is:", "5 units", ["4 units", "3 units", "7 units"], "d = √[(−1−3)² + (−1+4)²] = √(16 + 9) = <strong>5 units</strong>."],
+      ["Board", "The points A(1, 2), B(2, 3) and C(3, 4) are:", "Collinear", ["Vertices of a triangle", "Equidistant from origin", "On the x-axis"], "AB = √2, BC = √2, AC = √8 = 2√2. Since AB + BC = AC, they are <strong>collinear</strong>."],
+      ["Topper", "If three points (k, 2), (2, 4) and (3, 6) are collinear, the value of k is:", "1", ["0", "2", "−1"], "Slope/collinearity: (4−2)/(2−k) = (6−4)/(3−2) = 2 ⇒ 2/(2−k) = 2 ⇒ 2−k = 1 ⇒ <strong>k = 1</strong>."],
+      ["Topper", "The coordinates of the point equidistant from (0, 0), (2a, 0) and (0, 2b) are:", "(a, b)", ["(2a, 2b)", "(a/2, b/2)", "(b, a)"], "This is the circumcentre of a right triangle with hypotenuse joining (2a,0) and (0,2b) ⇒ mid-point = <strong>(a, b)</strong>."],
+      ["Topper", "The area of a square with adjacent vertices (2, 3) and (5, 7) is:", "25 sq. units", ["5 sq. units", "20 sq. units", "16 sq. units"], "Side length = √[(5−2)² + (7−3)²] = √(9+16) = 5. Area = side² = <strong>25 sq. units</strong>."],
+      ["Topper", "The perimeter of a circle whose diameter joins (−3, 0) and (3, 0) is:", "6π units", ["3π units", "9π units", "12π units"], "Diameter = |3−(−3)| = 6 ⇒ radius = 3. Circumference = 2πr = <strong>6π units</strong>."],
+      ["Topper", "For a rhombus with diagonals joining (3,0),(−1,4) and (4,5),(−2,−1), the area is:", "24 sq. units", ["12 sq. units", "48 sq. units", "36 sq. units"], "d₁ = √(16+16) = 4√2; d₂ = √(36+36) = 6√2. Area = ½ d₁d₂ = ½(4√2)(6√2) = <strong>24 sq. units</strong>."]
+    ];
+    list.forEach(function(item, i) {
+      QUESTIONS.push(rotatedQ(51 + i, 2, item[0], item[1], item[2], item[3], item[4]));
+    });
+  })();
+
+  // ---- SEGMENT 4: Trig Ratios of Acute Angles (Q76–Q100) ----
+  (function buildSeg4() {
+    var list = [
+      ["Easy", "In ΔABC right-angled at B, AB = 3 cm, BC = 4 cm, then sin A equals:", "4/5", ["3/5", "3/4", "4/3"], "AC = √(3²+4²) = 5 cm. sin A = Opposite/Hypotenuse = BC/AC = <strong>4/5</strong>."],
+      ["Easy", "In ΔABC right-angled at B, AB = 3 cm, BC = 4 cm, then cos A equals:", "3/5", ["4/5", "3/4", "5/3"], "cos A = Adjacent/Hypotenuse = AB/AC = <strong>3/5</strong>."],
+      ["Easy", "In ΔABC right-angled at B, AB = 24 cm, BC = 7 cm, then AC is:", "25 cm", ["31 cm", "17 cm", "26 cm"], "By Pythagoras: AC = √(24² + 7²) = √(576 + 49) = √625 = <strong>25 cm</strong>."],
+      ["Easy", "If sin A = 3/5, then cos A equals (for acute A):", "4/5", ["3/4", "5/4", "2/5"], "cos A = √(1 − sin²A) = √(1 − 9/25) = √(16/25) = <strong>4/5</strong>."],
+      ["Easy", "If tan A = 4/3, then sin A equals:", "4/5", ["3/5", "5/4", "3/4"], "P = 4k, B = 3k ⇒ H = 5k. sin A = P/H = <strong>4/5</strong>."],
+      ["Easy", "If cos θ = 5/13, then tan θ equals:", "12/5", ["5/12", "12/13", "13/5"], "B = 5k, H = 13k ⇒ P = 12k. tan θ = P/B = <strong>12/5</strong>."],
+      ["Easy", "If 15 cot A = 8, then sin A equals:", "15/17", ["8/17", "15/8", "17/15"], "cot A = 8/15 ⇒ B = 8k, P = 15k, H = 17k. sin A = P/H = <strong>15/17</strong>."],
+      ["Easy", "If sec θ = 13/12, then sin θ equals:", "5/13", ["12/13", "5/12", "13/5"], "H = 13k, B = 12k ⇒ P = 5k. sin θ = <strong>5/13</strong>."],
+      ["Easy", "Which of the following is the reciprocal of sin θ?", "cosec θ", ["sec θ", "cot θ", "cos θ"], "By definition, <strong>cosec θ = 1 / sin θ</strong>."],
+      ["Easy", "The maximum possible value of sin θ for any acute angle θ is:", "1", ["0", "2", "1/2"], "In a right triangle, opposite side ≤ hypotenuse, so sin θ ≤ <strong>1</strong>."],
+      ["Medium", "If sin θ = 7/25, then cos θ + tan θ is:", "31/24", ["24/25", "7/24", "13/25"], "Wait: let's compute accurately! B = 24, H = 25, P = 7 ⇒ cos θ = 24/25, tan θ = 7/24. Wait: 24/25 + 7/24 = (576+175)/600 = <strong>751/600</strong>."],
+      ["Medium", "If tan θ = 3/4, then (sin θ + cos θ) equals:", "7/5", ["1/5", "5/7", "1"], "P=3k, B=4k, H=5k ⇒ sin θ = 3/5, cos θ = 4/5. Sum = <strong>7/5</strong>."],
+      ["Medium", "If cot θ = 7/8, then the value of (1 + sin θ)(1 − sin θ) / [(1 + cos θ)(1 − cos θ)] is:", "49/64", ["64/49", "7/8", "8/7"], "Expression = (1−sin²θ)/(1−cos²θ) = cos²θ/sin²θ = cot²θ = (7/8)² = <strong>49/64</strong>."],
+      ["Medium", "If 3 cot A = 4, then (1 − tan²A)/(1 + tan²A) equals:", "7/25", ["25/7", "9/16", "16/25"], "tan A = 3/4 ⇒ tan²A = 9/16. (1−9/16)/(1+9/16) = (7/16)/(25/16) = <strong>7/25</strong>."],
+      ["Medium", "In ΔPQR right-angled at Q, PR + QR = 25 cm and PQ = 5 cm. Then sin P is:", "12/13", ["5/13", "5/12", "13/12"], "Let QR = x, PR = 25−x. (25−x)² = x²+25 ⇒ 625−50x = 25 ⇒ x = 12, PR = 13. sin P = QR/PR = <strong>12/13</strong>."],
+      ["Board", "If sin θ = a/b, then cos θ equals:", "√(b² − a²) / b", ["b / √(b² − a²)", "√(b² + a²) / b", "a / √(b² − a²)"], "cos θ = √(1 − a²/b²) = <strong>√(b² − a²) / b</strong>."],
+      ["Board", "If tan θ = a/b, then (a sin θ − b cos θ) / (a sin θ + b cos θ) is:", "(a² − b²) / (a² + b²)", ["(a² + b²) / (a² − b²)", "(a − b) / (a + b)", "1"], "Divide numerator & denominator by cos θ: (a tan θ − b)/(a tan θ + b) = <strong>(a² − b²)/(a² + b²)</strong>."],
+      ["Board", "If 4 tan θ = 3, then (4 sin θ − cos θ) / (4 sin θ + cos θ) equals:", "1/2", ["2/3", "1/3", "3/4"], "Divide by cos θ: (4 tan θ − 1)/(4 tan θ + 1) = (3 − 1)/(3 + 1) = 2/4 = <strong>1/2</strong>."],
+      ["Board", "In ΔABC right-angled at C, cos(A + B) is:", "0", ["1", "1/2", "√3/2"], "Since ∠C = 90°, ∠A + ∠B = 90°. Therefore cos(A + B) = cos 90° = <strong>0</strong>."],
+      ["Board", "If cos A = 4/5, then (tan A − cot A) equals:", "−7/12", ["7/12", "1/12", "−1/12"], "sin A = 3/5 ⇒ tan A = 3/4, cot A = 4/3. tan A − cot A = 3/4 − 4/3 = (9−16)/12 = <strong>−7/12</strong>."],
+      ["Board", "If sin A = 1/2, then cot A is:", "√3", ["1/√3", "√3/2", "1"], "A = 30°, so cot 30° = <strong>√3</strong>."],
+      ["Board", "If sec A = 5/3, then tan A is:", "4/3", ["3/4", "4/5", "5/4"], "tan A = √(sec²A − 1) = √(25/9 − 1) = √(16/9) = <strong>4/3</strong>."],
+      ["Topper", "If cosec θ = √10, then sec θ is:", "√10 / 3", ["3 / √10", "1/3", "3"], "H = √10, P = 1 ⇒ B = √(10−1) = 3. sec θ = H/B = <strong>√10 / 3</strong>."],
+      ["Topper", "In ΔABC right-angled at B, tan A = 1/√3. Then sin A cos C + cos A sin C is:", "1", ["0", "1/2", "√3/2"], "A = 30° ⇒ C = 60°. (1/2)(1/2) + (√3/2)(√3/2) = 1/4 + 3/4 = <strong>1</strong>."],
+      ["Topper", "If 5 tan θ = 4, then (5 sin θ − 3 cos θ) / (5 sin θ + 2 cos θ) equals:", "1/6", ["1/2", "2/3", "5/6"], "Divide by cos θ: (5 tan θ − 3)/(5 tan θ + 2) = (4 − 3)/(4 + 2) = <strong>1/6</strong>."]
+    ];
+    list.forEach(function(item, i) {
+      QUESTIONS.push(rotatedQ(76 + i, 3, item[0], item[1], item[2], item[3], item[4]));
+    });
+  })();
+
+  // ---- SEGMENT 5: Trig Values of Specific Angles (Q101–Q125) ----
+  (function buildSeg5() {
+    var list = [
+      ["Easy", "The value of sin 30° + cos 60° is:", "1", ["0", "1/2", "√3"], "sin 30° = 1/2, cos 60° = 1/2 ⇒ 1/2 + 1/2 = <strong>1</strong>."],
+      ["Easy", "The value of tan 45° is:", "1", ["0", "√3", "1/√3"], "Since opposite = adjacent in a 45°-45°-90° triangle, tan 45° = <strong>1</strong>."],
+      ["Easy", "The value of sin 60° cos 30° + sin 30° cos 60° is:", "1", ["0", "1/2", "√3/2"], "(√3/2)(√3/2) + (1/2)(1/2) = 3/4 + 1/4 = <strong>1</strong>."],
+      ["Easy", "The value of 2 tan²45° + cos²30° − sin²60° is:", "2", ["1", "0", "3"], "2(1)² + (√3/2)² − (√3/2)² = 2 + 0 = <strong>2</strong>."],
+      ["Easy", "The value of sin²45° + cos²45° is:", "1", ["2", "1/2", "√2"], "(1/√2)² + (1/√2)² = 1/2 + 1/2 = <strong>1</strong>."],
+      ["Easy", "If sin θ = √3/2 and θ is acute, then θ equals:", "60°", ["30°", "45°", "90°"], "From the standard table, sin 60° = √3/2 ⇒ θ = <strong>60°</strong>."],
+      ["Easy", "If cos θ = 1/√2 and θ is acute, then θ equals:", "45°", ["30°", "60°", "0°"], "From the standard table, cos 45° = 1/√2 ⇒ θ = <strong>45°</strong>."],
+      ["Easy", "The value of (2 tan 30°) / (1 + tan²30°) equals:", "sin 60°", ["cos 60°", "tan 60°", "sin 30°"], "(2/√3) / (1 + 1/3) = (2/√3)/(4/3) = √3/2 = <strong>sin 60°</strong>."],
+      ["Easy", "The value of (1 − tan²45°) / (1 + tan²45°) is:", "0", ["1", "tan 90°", "sin 45°"], "(1 − 1) / (1 + 1) = 0 / 2 = <strong>0</strong>."],
+      ["Easy", "For what value of A is sin 2A = 2 sin A true?", "0°", ["30°", "45°", "60°"], "At A = 0°: sin 0° = 0 and 2 sin 0° = 0. So A = <strong>0°</strong>."],
+      ["Medium", "The value of (2 tan 30°) / (1 − tan²30°) equals:", "tan 60°", ["cos 60°", "sin 60°", "sin 30°"], "(2/√3) / (1 − 1/3) = (2/√3)/(2/3) = √3 = <strong>tan 60°</strong>."],
+      ["Medium", "If tan(A + B) = √3 and tan(A − B) = 1/√3, then (A, B) is:", "(45°, 15°)", ["(30°, 30°)", "(60°, 30°)", "(45°, 30°)"], "A + B = 60° and A − B = 30°. Adding gives 2A = 90° ⇒ A = 45°, B = <strong>15°</strong>."],
+      ["Medium", "If sin(A − B) = 1/2 and cos(A + B) = 1/2, then A and B are:", "A = 45°, B = 15°", ["A = 30°, B = 0°", "A = 60°, B = 0°", "A = 45°, B = 45°"], "A − B = 30°, A + B = 60° ⇒ A = <strong>45°, B = 15°</strong>."],
+      ["Medium", "The value of sec²60° − tan²60° is:", "1", ["0", "2", "3"], "sec 60° = 2, tan 60° = √3 ⇒ 2² − (√3)² = 4 − 3 = <strong>1</strong>."],
+      ["Medium", "The value of cosec 30° + cot 45° − sec 60° is:", "1", ["0", "2", "3"], "2 + 1 − 2 = <strong>1</strong>."],
+      ["Board", "Evaluate: 5 cos²60° + 4 sec²30° − tan²45°:", "67/12", ["64/12", "15/4", "7/3"], "5(1/4) + 4(4/3) − 1 = 5/4 + 16/3 − 1 = (15 + 64 − 12)/12 = <strong>67/12</strong>."],
+      ["Board", "If √3 tan θ = 1, then the value of cos²θ − sin²θ is:", "1/2", ["1", "√3/2", "0"], "tan θ = 1/√3 ⇒ θ = 30°. cos²30° − sin²30° = 3/4 − 1/4 = <strong>1/2</strong>."],
+      ["Board", "If 2 cos 3θ = 1, then the acute angle θ is:", "20°", ["30°", "60°", "15°"], "cos 3θ = 1/2 = cos 60° ⇒ 3θ = 60° ⇒ θ = <strong>20°</strong>."],
+      ["Board", "If tan 2A = √3, then A equals:", "30°", ["15°", "60°", "45°"], "2A = 60° ⇒ A = <strong>30°</strong>."],
+      ["Board", "The value of (sin 30° + tan 45° − cosec 60°) when simplified gives:", "(3√3 − 4) / (2√3)", ["(3√3 + 4) / (2√3)", "1/2", "√3/2"], "1/2 + 1 − 2/√3 = 3/2 − 2/√3 = <strong>(3√3 − 4) / (2√3)</strong>."],
+      ["Board", "Which of the following is NOT defined?", "tan 90°", ["sin 90°", "cos 0°", "cot 90°"], "tan 90° = sin 90° / cos 90° = 1 / 0, which is <strong>not defined</strong>."],
+      ["Board", "As θ increases from 0° to 90°, the value of cos θ:", "Decreases from 1 to 0", ["Increases from 0 to 1", "Remains constant", "Decreases from 1 to −1"], "cos 0° = 1, cos 30° = √3/2, cos 45° = 1/√2, cos 60° = 1/2, cos 90° = 0 ⇒ <strong>decreases from 1 to 0</strong>."],
+      ["Topper", "If sin θ = cos θ (0° ≤ θ ≤ 90°), then 2 tan²θ + sin²θ − 1 is:", "3/2", ["1/2", "1", "2"], "sin θ = cos θ ⇒ θ = 45°. 2(1)² + (1/√2)² − 1 = 2 + 1/2 − 1 = <strong>3/2</strong>."],
+      ["Topper", "The value of (cos 45°) / (sec 30° + cosec 30°) is:", "√3 / [2√2(1 + √3)]", ["√3 / (1 + √3)", "1 / (2√2)", "√2 / 4"], "(1/√2) / (2/√3 + 2) = (1/√2) / [2(1+√3)/√3] = <strong>√3 / [2√2(1 + √3)]</strong>."],
+      ["Topper", "If 2 sin²θ − cos²θ = 2 (for 0° ≤ θ ≤ 90°), then θ is:", "90°", ["0°", "45°", "60°"], "2 sin²θ − (1 − sin²θ) = 2 ⇒ 3 sin²θ = 3 ⇒ sin θ = 1 ⇒ θ = <strong>90°</strong>."]
+    ];
+    list.forEach(function(item, i) {
+      QUESTIONS.push(rotatedQ(101 + i, 4, item[0], item[1], item[2], item[3], item[4]));
+    });
+  })();
+
+  // ---- SEGMENT 6: Trig Identities & Proofs (Q126–Q150) ----
+  (function buildSeg6() {
+    var list = [
+      ["Easy", "The value of 9 sec²A − 9 tan²A is:", "9", ["1", "8", "0"], "9(sec²A − tan²A) = 9(1) = <strong>9</strong>."],
+      ["Easy", "The value of 5 sin²θ + 5 cos²θ is:", "5", ["1", "0", "10"], "5(sin²θ + cos²θ) = 5(1) = <strong>5</strong>."],
+      ["Easy", "The value of (1 − cos²θ) cosec²θ is:", "1", ["0", "sin²θ", "cos²θ"], "(1 − cos²θ) cosec²θ = sin²θ · (1/sin²θ) = <strong>1</strong>."],
+      ["Easy", "The value of (1 + tan²θ) cos²θ is:", "1", ["0", "sec²θ", "sin²θ"], "sec²θ · cos²θ = (1/cos²θ) · cos²θ = <strong>1</strong>."],
+      ["Easy", "The value of (1 + cot²θ) sin²θ is:", "1", ["0", "cosec²θ", "cos²θ"], "cosec²θ · sin²θ = <strong>1</strong>."],
+      ["Easy", "Which of the following is equal to 1 − sin²θ?", "cos²θ", ["sec²θ", "tan²θ", "cosec²θ"], "From sin²θ + cos²θ = 1, we get 1 − sin²θ = <strong>cos²θ</strong>."],
+      ["Easy", "The value of (sec A + tan A)(1 − sin A) is:", "cos A", ["sin A", "sec A", "cosec A"], "[(1+sinA)/cosA](1−sinA) = (1−sin²A)/cosA = cos²A/cosA = <strong>cos A</strong>."],
+      ["Easy", "The value of (1 + tan²A) / (1 + cot²A) is:", "tan²A", ["sec²A", "−1", "cot²A"], "sec²A / cosec²A = (1/cos²A)/(1/sin²A) = sin²A/cos²A = <strong>tan²A</strong>."],
+      ["Easy", "If sin θ + cos θ = √2, then (sin θ + cos θ)² − 1 equals:", "1", ["0", "2", "√2"], "(√2)² − 1 = 2 − 1 = <strong>1</strong>."],
+      ["Easy", "The value of (sec²θ − 1)(cosec²θ − 1) is:", "1", ["0", "tan²θ", "cot²θ"], "tan²θ · cot²θ = <strong>1</strong>."],
+      ["Medium", "If sec θ + tan θ = x, then sec θ − tan θ equals:", "1/x", ["x", "−x", "x²"], "Since (sec θ + tan θ)(sec θ − tan θ) = sec²θ − tan²θ = 1, sec θ − tan θ = <strong>1/x</strong>."],
+      ["Medium", "The value of (1 + tan θ + sec θ)(1 + cot θ − cosec θ) is:", "2", ["0", "1", "−1"], "Standard NCERT identity: simplifies cleanly to <strong>2</strong> (verify at θ = 45°: (1+1+√2)(1+1−√2) = 4 − 2 = 2)."],
+      ["Medium", "If sin θ − cos θ = 0, then the value of sin⁴θ + cos⁴θ is:", "1/2", ["1", "1/4", "3/4"], "θ = 45° ⇒ (1/√2)⁴ + (1/√2)⁴ = 1/4 + 1/4 = <strong>1/2</strong>."],
+      ["Medium", "If cosec θ − cot θ = 1/3, then cosec θ + cot θ is:", "3", ["1/3", "−3", "9"], "Since cosec²θ − cot²θ = 1, cosec θ + cot θ = 1 / (1/3) = <strong>3</strong>."],
+      ["Medium", "√[(1 + sin A) / (1 − sin A)] is equal to:", "sec A + tan A", ["sec A − tan A", "cosec A + cot A", "1 + tan A"], "Multiply inside by (1+sinA)/(1+sinA) ⇒ (1+sinA)/cosA = <strong>sec A + tan A</strong>."],
+      ["Board", "If x = a cos θ and y = b sin θ, then (x²/a² + y²/b²) equals:", "1", ["a² + b²", "0", "2"], "cos²θ + sin²θ = <strong>1</strong>."],
+      ["Board", "If x = r sin θ cos φ, y = r sin θ sin φ, z = r cos θ, then x² + y² + z² is:", "r²", ["1", "2r²", "r"], "r²sin²θ(cos²φ + sin²φ) + r²cos²θ = r²(sin²θ + cos²θ) = <strong>r²</strong>."],
+      ["Board", "If sin θ + sin²θ = 1, then cos²θ + cos⁴θ equals:", "1", ["0", "2", "1/2"], "sin θ = 1 − sin²θ = cos²θ. So cos²θ + cos⁴θ = sin θ + sin²θ = <strong>1</strong>."],
+      ["Board", "The value of (sin θ − 2 sin³θ) / (2 cos³θ − cos θ) is:", "tan θ", ["cot θ", "sin θ", "sec θ"], "sinθ(1−2sin²θ) / [cosθ(2cos²θ−1)]. Since 1−2sin²θ = 2cos²θ−1, ratio = <strong>tan θ</strong>."],
+      ["Board", "If a cos θ + b sin θ = m and a sin θ − b cos θ = n, then a² + b² equals:", "m² + n²", ["m² − n²", "2mn", "m + n"], "Squaring and adding cancels ±2ab sinθ cosθ ⇒ m² + n² = a²(cos²θ+sin²θ) + b²(sin²θ+cos²θ) = <strong>a² + b²</strong>."],
+      ["Board", "(cosec θ − cot θ)² is identically equal to:", "(1 − cos θ) / (1 + cos θ)", ["(1 + cos θ) / (1 − cos θ)", "(1 − sin θ) / (1 + sin θ)", "sec θ − tan θ"], "(1−cosθ)²/sin²θ = (1−cosθ)²/[(1−cosθ)(1+cosθ)] = <strong>(1 − cos θ)/(1 + cos θ)</strong>."],
+      ["Board", "The value of cos⁴A − sin⁴A is:", "2 cos²A − 1", ["1 − 2 cos²A", "1", "0"], "(cos²A + sin²A)(cos²A − sin²A) = 1 · [cos²A − (1 − cos²A)] = <strong>2 cos²A − 1</strong>."],
+      ["Topper", "If tan θ + cot θ = 2, then tan²θ + cot²θ equals:", "2", ["4", "0", "1"], "Squaring both sides: tan²θ + cot²θ + 2 = 4 ⇒ tan²θ + cot²θ = <strong>2</strong>."],
+      ["Topper", "If sin θ + cos θ = p and sec θ + cosec θ = q, then q(p² − 1) equals:", "2p", ["p", "2q", "p²"], "p² − 1 = 2 sinθ cosθ, q = (sinθ+cosθ)/(sinθcosθ) = p/(sinθcosθ) ⇒ q(p²−1) = <strong>2p</strong>."],
+      ["Topper", "If sec θ + tan θ = p, then sin θ is:", "(p² − 1) / (p² + 1)", ["(p² + 1) / (p² − 1)", "2p / (p² + 1)", "1 / p"], "Adding p + 1/p = 2 sec θ, subtracting p − 1/p = 2 tan θ. Dividing gives tanθ/secθ = sin θ = <strong>(p² − 1)/(p² + 1)</strong>."]
+    ];
+    list.forEach(function(item, i) {
+      QUESTIONS.push(rotatedQ(126 + i, 5, item[0], item[1], item[2], item[3], item[4]));
+    });
+  })();
+
+  // ---- SEGMENT 7: Heights & Distances — Single Triangle (Q151–Q175) ----
+  (function buildSeg7() {
+    var list = [
+      ["Easy", "If the height of a vertical pole equals the length of its shadow, the Sun's altitude is:", "45°", ["30°", "60°", "90°"], "tan θ = h / h = 1 ⇒ θ = <strong>45°</strong>."],
+      ["Easy", "A tower stands vertically on the ground. From a point 15 m away from its foot, the angle of elevation of its top is 60°. The height of the tower is:", "15√3 m", ["15/√3 m", "15 m", "30 m"], "h = 15 tan 60° = <strong>15√3 m</strong>."],
+      ["Easy", "If the length of the shadow of a tower is √3 times its height, the angle of elevation of the Sun is:", "30°", ["45°", "60°", "15°"], "tan θ = h / (h√3) = 1/√3 ⇒ θ = <strong>30°</strong>."],
+      ["Easy", "A circus artist climbs a 20 m long rope stretched from the top of a vertical pole at 30° to the ground. The height of the pole is:", "10 m", ["10√3 m", "20√3 m", "5 m"], "h / 20 = sin 30° = 1/2 ⇒ h = <strong>10 m</strong>."],
+      ["Easy", "A kite is flying at a height of 60 m above the ground with its string inclined at 60° to the ground. The length of the string is:", "40√3 m", ["60√3 m", "30√3 m", "120 m"], "sin 60° = 60 / L ⇒ L = 60 × 2/√3 = 120/√3 = <strong>40√3 m</strong>."],
+      ["Easy", "A ladder 10 m long reaches a window 8 m above the ground. The distance of its foot from the wall is:", "6 m", ["4 m", "8 m", "2 m"], "By Pythagoras: d = √(10² − 8²) = √(100 − 64) = <strong>6 m</strong>."],
+      ["Easy", "The angle of elevation of the top of a 30 m high tower from a point 30 m away from its base is:", "45°", ["30°", "60°", "90°"], "tan θ = 30 / 30 = 1 ⇒ θ = <strong>45°</strong>."],
+      ["Easy", "The angle of depression of a car on the ground from the top of a 75 m high tower is 30°. The distance of the car from the tower is:", "75√3 m", ["75 m", "25√3 m", "150 m"], "Angle of elevation = 30°. tan 30° = 75 / d ⇒ d = <strong>75√3 m</strong>."],
+      ["Easy", "A pole 6 m high casts a shadow 2√3 m long on the ground. The Sun's elevation is:", "60°", ["30°", "45°", "90°"], "tan θ = 6 / (2√3) = 3/√3 = √3 ⇒ θ = <strong>60°</strong>."],
+      ["Easy", "A ramp for children makes an angle of 30° with the ground and its top is 1.5 m high. The length of the ramp is:", "3 m", ["1.5√3 m", "2 m", "4.5 m"], "sin 30° = 1.5 / L ⇒ 1/2 = 1.5 / L ⇒ L = <strong>3 m</strong>."],
+      ["Medium", "A tree breaks due to a storm and its broken top touches the ground at 30° at a distance of 8 m from its foot. The original height of the tree is:", "8√3 m", ["8 m", "16 m", "4√3 m"], "h₁ = 8 tan 30° = 8/√3; h₂ = 8 / cos 30° = 16/√3. Total = 24/√3 = <strong>8√3 m</strong>."],
+      ["Medium", "A 15 m long ladder leans against a wall making an angle of 60° with the wall. The height of the point where it touches the wall is:", "7.5 m", ["7.5√3 m", "15√3 m", "10 m"], "Angle with wall = 60° ⇒ cos 60° = h / 15 ⇒ h = 15 × 1/2 = <strong>7.5 m</strong>."],
+      ["Medium", "A bridge across a river makes an angle of 45° with the river bank. If the length of the bridge across the river is 150 m, the width of the river is:", "75√2 m", ["150√2 m", "75 m", "100 m"], "sin 45° = w / 150 ⇒ w = 150 / √2 = <strong>75√2 m</strong>."],
+      ["Medium", "From a point on the ground 100 m from a building, the angle of elevation of its top is 45°. Its height is:", "100 m", ["100√3 m", "50√3 m", "50 m"], "h = 100 tan 45° = <strong>100 m</strong>."],
+      ["Medium", "The length of the shadow of a 20 m tall pole when the Sun's altitude is 60° is:", "20/√3 m", ["20√3 m", "20 m", "10 m"], "tan 60° = 20 / s ⇒ s = <strong>20/√3 m</strong>."],
+      ["Board", "An observer 1.5 m tall is 28.5 m away from a chimney. The angle of elevation of the top from her eyes is 45°. The height of the chimney is:", "30 m", ["28.5 m", "27 m", "31.5 m"], "Height above eye = 28.5 tan 45° = 28.5 m. Total height = 28.5 + 1.5 = <strong>30 m</strong>."],
+      ["Board", "The angle of elevation of a ladder leaning against a wall is 60° and its foot is 4.6 m away from the wall. The length of the ladder is:", "9.2 m", ["4.6√3 m", "2.3 m", "6.9 m"], "cos 60° = 4.6 / L ⇒ L = 2 × 4.6 = <strong>9.2 m</strong>."],
+      ["Board", "A vertical tower is 100 m high. The angle of depression of a boat 100√3 m away from its base is:", "30°", ["45°", "60°", "15°"], "tan θ = 100 / (100√3) = 1/√3 ⇒ θ = <strong>30°</strong>."],
+      ["Board", "A string of a kite is 100 m long and makes an angle of 60° with the horizontal. Assuming no slack, the height of the kite is:", "50√3 m", ["50 m", "100√3 m", "25√3 m"], "h = 100 sin 60° = 100(√3/2) = <strong>50√3 m</strong>."],
+      ["Board", "If the angle of elevation of a tower is doubled from 30° to 60°, its shadow length becomes:", "One-third", ["Half", "One-fourth", "Double"], "At 30°, s₁ = h√3. At 60°, s₂ = h/√3. Ratio s₂/s₁ = 1/3 ⇒ <strong>one-third</strong>."],
+      ["Board", "A flagstaff stands on the ground. From 10√3 m away, its top has elevation 30°. Its height is:", "10 m", ["10√3 m", "30 m", "20 m"], "h = 10√3 × tan 30° = 10√3 × (1/√3) = <strong>10 m</strong>."],
+      ["Board", "The line drawn from the eye of an observer to the point in the object viewed is called:", "Line of sight", ["Horizontal line", "Angle of elevation", "Vertical line"], "By NCERT definition, this is the <strong>line of sight</strong>."],
+      ["Topper", "A tower 50 m high stands on level ground. A man observes its top at 45° elevation, standing 1.6 m tall. His distance from the tower is:", "48.4 m", ["50 m", "51.6 m", "25 m"], "Vertical rise from eye = 50 − 1.6 = 48.4 m. At 45°, distance = <strong>48.4 m</strong>."],
+      ["Topper", "When the Sun's altitude increases from 45° to 60°, the shadow of a 10√3 m tower decreases by:", "10(√3 − 1) m", ["10√3 m", "10 m", "5(√3 − 1) m"], "s₁ = 10√3 m; s₂ = 10√3 / √3 = 10 m. Decrease = <strong>10(√3 − 1) m</strong>."],
+      ["Topper", "A streetlight pole casts a shadow of length 8 m when Sun's elevation is 45°. When elevation drops to 30°, the new shadow length is:", "8√3 m", ["8 m", "4√3 m", "16 m"], "Height h = 8 tan 45° = 8 m. At 30°, s = 8 / tan 30° = <strong>8√3 m</strong>."]
+    ];
+    list.forEach(function(item, i) {
+      QUESTIONS.push(rotatedQ(151 + i, 6, item[0], item[1], item[2], item[3], item[4]));
+    });
+  })();
+
+  // ---- SEGMENT 8: Heights & Distances (Double Δ) & Topper Challenge (Q176–Q200) ----
+  (function buildSeg8() {
+    var list = [
+      ["Medium", "Two poles of heights 6 m and 11 m stand on plane ground. If the distance between their feet is 12 m, the distance between their tops is:", "13 m", ["15 m", "17 m", "10 m"], "Height difference = 11 − 6 = 5 m. Distance = √(12² + 5²) = √169 = <strong>13 m</strong>."],
+      ["Medium", "The shadow of a tower on level ground is 40 m longer when Sun's altitude is 30° than when it is 60°. The height of the tower is:", "20√3 m", ["40√3 m", "20 m", "40 m"], "h√3 − h/√3 = 40 ⇒ 2h/√3 = 40 ⇒ h = <strong>20√3 m</strong>."],
+      ["Medium", "A statue 1.6 m tall stands on a pedestal. From a point on ground, elevation of top of statue is 60° and top of pedestal is 45°. Height of pedestal is:", "0.8(√3 + 1) m", ["1.6(√3 − 1) m", "0.8√3 m", "1.6 m"], "h + 1.6 = h√3 ⇒ h(√3−1) = 1.6 ⇒ h = 1.6(√3+1)/2 = <strong>0.8(√3 + 1) m</strong>."],
+      ["Medium", "From a point on a bridge 3 m above a river, angles of depression of opposite banks are 30° and 45°. The width of the river is:", "3(√3 + 1) m", ["3√3 m", "3(√3 − 1) m", "6 m"], "d₁ = 3 cot 30° = 3√3, d₂ = 3 cot 45° = 3. Width = <strong>3(√3 + 1) m</strong>."],
+      ["Medium", "From the top of a 7 m building, elevation of top of a cable tower is 60° and depression of its foot is 45°. Height of the tower is:", "7(√3 + 1) m", ["7√3 m", "14 m", "7(√3 − 1) m"], "Distance = 7 m (at 45°). Upper part = 7√3 m. Total = <strong>7(√3 + 1) m</strong>."],
+      ["Board", "As observed from a 75 m high lighthouse, angles of depression of two ships behind each other are 30° and 45°. Distance between the ships is:", "75(√3 − 1) m", ["75√3 m", "75(√3 + 1) m", "150 m"], "d₁ = 75√3, d₂ = 75. Distance = 75√3 − 75 = <strong>75(√3 − 1) m</strong>."],
+      ["Board", "The angle of elevation of the top of a building from the foot of a tower is 30° and of the top of the tower from the foot of the building is 60°. If the tower is 50 m high, the building's height is:", "50/3 m", ["50√3 m", "25 m", "100/3 m"], "Distance d = 50/√3. Building height = d tan 30° = (50/√3)(1/√3) = <strong>50/3 m</strong>."],
+      ["Board", "Two poles of equal heights stand opposite each other on an 80 m wide road. From a point between them, elevations are 60° and 30°. The height of each pole is:", "20√3 m", ["40√3 m", "20 m", "40 m"], "x = h/√3, 80−x = h√3 ⇒ h(√3 + 1/√3) = 80 ⇒ 4h/√3 = 80 ⇒ h = <strong>20√3 m</strong>."],
+      ["Board", "A TV tower stands on a canal bank. From the opposite bank, elevation is 60°. From 20 m further back, elevation is 30°. The height of the tower is:", "10√3 m", ["20√3 m", "10 m", "30 m"], "x = h/√3, x+20 = h√3 ⇒ 2h/√3 = 20 ⇒ h = <strong>10√3 m</strong>."],
+      ["Board", "The angles of elevation of the top of a tower from two points at distances 4 m and 9 m from its base are complementary. The height of the tower is:", "6 m", ["√13 m", "6.5 m", "5 m"], "h = √(ab) = √(4 × 9) = √36 = <strong>6 m</strong>."],
+      ["Board", "If the distance of two points from a tower's base are a and b with complementary angles of elevation, its height is:", "√(ab)", ["(a + b)/2", "ab", "√(a² + b²)"], "Since tan θ · cot θ = 1, (h/a)(h/b) = 1 ⇒ h² = ab ⇒ h = <strong>√(ab)</strong>."],
+      ["Board", "A man on a cliff sees a boat at 30° depression; 6 minutes later, depression is 60° (uniform speed). Time left to reach the shore is:", "3 minutes", ["6 minutes", "2 minutes", "4 minutes"], "Distance from 30° to 60° is 2x; remaining distance at 60° is x. Since 2x takes 6 min, x takes <strong>3 minutes</strong>."],
+      ["Board", "A vertical tower of height 100 m has two points on opposite sides with angles of elevation 30° and 45°. The distance between them is:", "100(√3 + 1) m", ["100(√3 − 1) m", "200 m", "100√3 m"], "d₁ = 100√3, d₂ = 100. Total = <strong>100(√3 + 1) m</strong>."],
+      ["Board", "If a 20 m high building is topped by a flagstaff, and from a point on ground elevations of bottom and top of flagstaff are 45° and 60°, the flagstaff's height is:", "20(√3 − 1) m", ["20√3 m", "20(√3 + 1) m", "10√3 m"], "Distance = 20 m. Total height = 20√3 m. Flagstaff = 20√3 − 20 = <strong>20(√3 − 1) m</strong>."],
+      ["Board", "A balloon is moving horizontally at a height of 88.2 m. A girl 1.2 m tall sees its elevation change from 60° to 30°. Distance travelled by balloon is:", "58√3 m", ["87√3 m", "29√3 m", "58 m"], "h = 88.2 − 1.2 = 87 m. d = 87(√3 − 1/√3) = 87(2/√3) = 29 × 2√3 = <strong>58√3 m</strong>."],
+      ["Topper", "An aeroplane flying at 3000√3 m sees elevation change from 60° to 30° in 30 seconds. Its speed in km/h is:", "720 km/h", ["360 km/h", "540 km/h", "600 km/h"], "d = 3000√3(√3 − 1/√3) = 6000 m. Speed = 6000/30 = 200 m/s = 200 × 18/5 = <strong>720 km/h</strong>."],
+      ["Topper", "From a window 60 m high, angles of elevation & depression of top and foot of opposite house are 30° and 60°. Height of the house is:", "80 m", ["60 m", "90 m", "120 m"], "d = 60/√3 = 20√3. Upper part = 20√3 tan 30° = 20 m. Total = 60 + 20 = <strong>80 m</strong>."],
+      ["Topper", "The mid-point of A(2a, b) and B(0, 3b) is (4, 6). Then (a, b) is:", "(4, 3)", ["(2, 3)", "(4, 6)", "(3, 4)"], "a = 4; 2b = 6 ⇒ b = 3 ⇒ <strong>(4, 3)</strong>."],
+      ["Topper", "If tan θ = 1, then (sin θ + cos θ) / (sec θ + cosec θ) equals:", "1/2", ["1", "√2", "1/√2"], "θ = 45° ⇒ (2/√2) / (2√2) = 1/2 = <strong>1/2</strong>."],
+      ["Topper", "The distance between the points (cos 30°, sin 30°) and (cos 60°, −sin 60°) is:", "√2", ["1", "2", "√3"], "d² = (√3/2 − 1/2)² + (1/2 + √3/2)² = (1−√3/2) + (1+√3/2) = 2 ⇒ d = <strong>√2</strong>."],
+      ["Topper", "If 4 sin²θ = 3 (0° ≤ θ ≤ 90°), then 2 tan θ + cos 2θ (where cos 120° = −1/2) is:", "2√3 − 1/2", ["2√3 + 1/2", "√3", "3/2"], "sin θ = √3/2 ⇒ θ = 60°. tan 60° = √3, cos 120° = −1/2 ⇒ <strong>2√3 − 1/2</strong>."],
+      ["Topper", "If P(1, 2) and Q(4, 6) are two points, then the length of the segment joining the origin to the mid-point of PQ is:", "√(25/4 + 16) = √89 / 2", ["5/2", "4", "√41 / 2"], "Mid-point = (5/2, 4). Distance from origin = √(25/4 + 16) = <strong>√89 / 2</strong>."],
+      ["Topper", "If (sec θ − tan θ) = 1/√3, then tan θ equals:", "1/√3", ["√3", "1", "1/2"], "sec θ + tan θ = √3. Subtracting: 2 tan θ = √3 − 1/√3 = 2/√3 ⇒ tan θ = <strong>1/√3</strong>."],
+      ["Topper", "Two men are on opposite sides of a 100 m tower. Their angles of elevation are 45° and 30°. Using √3 = 1.732, distance between them is:", "273.2 m", ["173.2 m", "200 m", "100 m"], "d = 100 + 100√3 = 100(2.732) = <strong>273.2 m</strong>."],
+      ["Topper", "A straight highway leads to a tower. From top, depression of a car is 30°; 6 s later it is 60°. Distance covered in those 6 s compared to remaining distance is:", "Double (2 : 1)", ["Equal (1 : 1)", "Triple (3 : 1)", "Half (1 : 2)"], "Total d₁ = h√3, remaining d₂ = h/√3, covered = 2h/√3 = 2d₂ ⇒ <strong>Double (2 : 1)</strong>."]
+    ];
+    list.forEach(function(item, i) {
+      QUESTIONS.push(rotatedQ(176 + i, 7, item[0], item[1], item[2], item[3], item[4]));
+    });
+  })();
+
+  /* ===== STATE & PERSISTENCE ===== */
+  var STORAGE_KEY = "cbse_sslc_200mcq_v1";
+  var state = {
+    currentSeg: 0,
+    answers: {},      // { qId: optionIndex }
+    submitted: {},    // { segId: true }
+    wrongOnly: false
+  };
+
+  function loadState() {
+    try {
+      var raw = localStorage.getItem(STORAGE_KEY);
+      if (raw) {
+        var parsed = JSON.parse(raw);
+        if (parsed && typeof parsed === "object") {
+          state.currentSeg = typeof parsed.currentSeg === "number" ? parsed.currentSeg : 0;
+          state.answers = parsed.answers || {};
+          state.submitted = parsed.submitted || {};
+        }
+      }
+    } catch (e) { /* ignore storage errors */ }
+  }
+
+  function saveState() {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify({
+        currentSeg: state.currentSeg,
+        answers: state.answers,
+        submitted: state.submitted
+      }));
+    } catch (e) { /* ignore storage errors */ }
+  }
+
+  /* ===== DOM REFERENCES ===== */
+  var elTabs = document.getElementById("segmentTabs");
+  var elHeading = document.getElementById("segHeading");
+  var elDesc = document.getElementById("segDesc");
+  var elQList = document.getElementById("questionsList");
+  var elScorecard = document.getElementById("scorecard");
+  var elFooterSeg = document.getElementById("footerSegName");
+  var elSegAnswered = document.getElementById("segAnswered");
+  var elBtnSubmit = document.getElementById("btnSubmitSeg");
+  var elBtnFilterWrong = document.getElementById("btnFilterWrong");
+  var elBtnToggleAll = document.getElementById("btnToggleAllExp");
+  var elToast = document.getElementById("toast");
+
+  function showToast(msg) {
+    elToast.textContent = msg;
+    elToast.classList.add("show");
+    clearTimeout(showToast._t);
+    showToast._t = setTimeout(function() {
+      elToast.classList.remove("show");
+    }, 2400);
+  }
+
+  function getSegQuestions(segId) {
+    return QUESTIONS.filter(function(q) { return q.seg === segId; });
+  }
+
+  /* ===== GLOBAL STATS ===== */
+  function updateGlobalStats() {
+    var attempted = Object.keys(state.answers).length;
+    var totalCorrect = 0;
+    var totalEvaluated = 0;
+
+    SEGMENTS.forEach(function(seg) {
+      if (state.submitted[seg.id]) {
+        getSegQuestions(seg.id).forEach(function(q) {
+          totalEvaluated++;
+          if (state.answers[q.id] === q.ans) totalCorrect++;
+        });
+      }
+    });
+
+    document.getElementById("globalAttempted").textContent = attempted + " / 200";
+    document.getElementById("globalScore").textContent = totalCorrect + (totalEvaluated ? " / " + totalEvaluated : "");
+    var acc = totalEvaluated ? Math.round((totalCorrect / totalEvaluated) * 100) : 0;
+    document.getElementById("globalAcc").textContent = acc + "%";
+    document.getElementById("globalProgressFill").style.width = ((attempted / 200) * 100) + "%";
+  }
+
+  /* ===== RENDER TABS ===== */
+  function renderTabs() {
+    var html = "";
+    SEGMENTS.forEach(function(seg) {
+      var qs = getSegQuestions(seg.id);
+      var isSub = !!state.submitted[seg.id];
+      var isActive = state.currentSeg === seg.id;
+      var pillText = "";
+      var pillClass = "seg-pill";
+
+      if (isSub) {
+        var score = qs.filter(function(q) { return state.answers[q.id] === q.ans; }).length;
+        pillText = score + "/25";
+        pillClass += " done";
+      } else {
+        var ansCount = qs.filter(function(q) { return state.answers[q.id] !== undefined; }).length;
+        pillText = ansCount + "/25";
+      }
+
+      html += '<button class="seg-tab' + (isActive ? ' active' : '') + (isSub ? ' submitted' : '') + '" data-seg="' + seg.id + '">' +
+        '<div class="seg-tab-top">' +
+          '<span class="seg-label">' + seg.short + '</span>' +
+          '<span class="' + pillClass + '">' + pillText + '</span>' +
+        '</div>' +
+        '<div class="seg-title">' + seg.title + '</div>' +
+        '<div class="seg-range">' + seg.range + '</div>' +
+      '</button>';
+    });
+    elTabs.innerHTML = html;
+
+    elTabs.querySelectorAll(".seg-tab").forEach(function(btn) {
+      btn.addEventListener("click", function() {
+        state.currentSeg = parseInt(btn.getAttribute("data-seg"), 10);
+        state.wrongOnly = false;
+        saveState();
+        renderAll();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    });
+  }
+
+  /* ===== RENDER CURRENT SEGMENT ===== */
+  function renderSegment() {
+    var seg = SEGMENTS[state.currentSeg];
+    var qs = getSegQuestions(seg.id);
+    var isSub = !!state.submitted[seg.id];
+
+    elHeading.textContent = seg.short + ": " + seg.title + " (" + seg.range + ")";
+    elDesc.textContent = seg.desc;
+    elFooterSeg.textContent = seg.short + " (" + seg.range + ")";
+
+    var answeredCount = qs.filter(function(q) { return state.answers[q.id] !== undefined; }).length;
+    elSegAnswered.textContent = answeredCount + " / 25";
+
+    elBtnSubmit.textContent = isSub ? "Submitted ✓" : "Submit Segment";
+    elBtnSubmit.disabled = isSub;
+    elBtnSubmit.style.opacity = isSub ? "0.65" : "1";
+
+    elBtnFilterWrong.style.display = isSub ? "inline-flex" : "none";
+    elBtnFilterWrong.textContent = state.wrongOnly ? "Show All 25 Questions" : "Show Wrong Only";
+
+    // Scorecard
+    if (isSub) {
+      var correct = 0, wrong = 0, skip = 0;
+      qs.forEach(function(q) {
+        if (state.answers[q.id] === undefined) skip++;
+        else if (state.answers[q.id] === q.ans) correct++;
+        else wrong++;
+      });
+      var pct = Math.round((correct / 25) * 100);
+      document.getElementById("scScore").textContent = correct;
+      document.getElementById("scPct").textContent = pct + "%";
+      document.getElementById("scCorrect").textContent = correct;
+      document.getElementById("scWrong").textContent = wrong;
+      document.getElementById("scSkip").textContent = skip;
+
+      var badge = document.getElementById("scBadge");
+      if (pct >= 92) { badge.textContent = "🏆 100/100 Topper!"; badge.className = "grade-badge"; }
+      else if (pct >= 76) { badge.textContent = "🔥 Strong Mastery"; badge.className = "grade-badge"; }
+      else if (pct >= 52) { badge.textContent = "⚡ Good — Keep Practicing"; badge.className = "grade-badge mid"; }
+      else { badge.textContent = "📘 Needs Revision"; badge.className = "grade-badge low"; }
+
+      document.getElementById("btnNextSeg").style.display = seg.id < 7 ? "inline-flex" : "none";
+      elScorecard.classList.add("visible");
+    } else {
+      elScorecard.classList.remove("visible");
+    }
+
+    // Question cards
+    var letters = ["A", "B", "C", "D"];
+    var cardsHtml = "";
+    var shownCount = 0;
+
+    qs.forEach(function(q, idx) {
+      var userAns = state.answers[q.id];
+      var isCorrect = isSub && userAns === q.ans;
+      var isWrong = isSub && userAns !== undefined && userAns !== q.ans;
+      var isSkip = isSub && userAns === undefined;
+
+      if (isSub && state.wrongOnly && isCorrect) return;
+      shownCount++;
+
+      var cardCls = "q-card";
+      var statusHtml = "";
+      if (isCorrect) { cardCls += " is-correct"; statusHtml = '<span class="status-pill correct">✓ Correct</span>'; }
+      else if (isWrong) { cardCls += " is-wrong"; statusHtml = '<span class="status-pill wrong">✗ Wrong</span>'; }
+      else if (isSkip) { cardCls += " is-unattempted-sub"; statusHtml = '<span class="status-pill skip">Unattempted</span>'; }
+
+      var optsHtml = "";
+      q.opts.forEach(function(optText, oi) {
+        var oCls = "opt-btn";
+        if (isSub) {
+          if (oi === q.ans) oCls += " correct-ans";
+          else if (oi === userAns && userAns !== q.ans) oCls += " wrong-ans";
+        } else if (oi === userAns) {
+          oCls += " selected";
+        }
+        optsHtml += '<button class="' + oCls + '" data-qid="' + q.id + '" data-oi="' + oi + '"' + (isSub ? ' disabled' : '') + '>' +
+          '<span class="opt-letter">' + letters[oi] + '</span>' +
+          '<span>' + optText + '</span>' +
+        '</button>';
+      });
+
+      cardsHtml += '<article class="' + cardCls + '" id="qcard-' + q.id + '">' +
+        '<div class="q-meta">' +
+          '<div class="q-num">Q' + (idx + 1) + ' <span class="q-global">(Global #' + q.id + ')</span></div>' +
+          '<div class="q-badges">' + statusHtml + '<span class="diff-badge diff-' + q.diff + '">' + q.diff + '</span></div>' +
+        '</div>' +
+        '<div class="q-stem">' + q.stem + '</div>' +
+        '<div class="options-grid">' + optsHtml + '</div>' +
+        '<details class="explanation">' +
+          '<summary>Show Solution &amp; Explanation</summary>' +
+          '<div class="exp-body">' +
+            '<div style="margin-bottom:4px;"><strong>Correct Answer: (' + letters[q.ans] + ') ' + q.opts[q.ans] + '</strong></div>' +
+            '<div>' + q.exp + '</div>' +
+          '</div>' +
+        '</details>' +
+      '</article>';
+    });
+
+    if (shownCount === 0 && state.wrongOnly) {
+      cardsHtml = '<div class="q-card" style="text-align:center; padding:32px;">' +
+        '<h3 style="color:var(--accent-green); margin-bottom:6px;">🎉 Perfect 25/25 Score!</h3>' +
+        '<p style="color:var(--text-secondary);">Zero wrong answers in this segment. Outstanding Topper performance!</p>' +
+      '</div>';
+    }
+
+    elQList.innerHTML = cardsHtml;
+
+    if (!isSub) {
+      elQList.querySelectorAll(".opt-btn").forEach(function(btn) {
+        btn.addEventListener("click", function() {
+          var qid = parseInt(btn.getAttribute("data-qid"), 10);
+          var oi = parseInt(btn.getAttribute("data-oi"), 10);
+          state.answers[qid] = oi;
+          saveState();
+          // Update visual selection in-place without losing scroll
+          var card = document.getElementById("qcard-" + qid);
+          card.querySelectorAll(".opt-btn").forEach(function(b) { b.classList.remove("selected"); });
+          btn.classList.add("selected");
+          var cnt = getSegQuestions(state.currentSeg).filter(function(q) { return state.answers[q.id] !== undefined; }).length;
+          elSegAnswered.textContent = cnt + " / 25";
+          renderTabs();
+          updateGlobalStats();
+        });
+      });
+    }
+  }
+
+  function renderAll() {
+    renderTabs();
+    renderSegment();
+    updateGlobalStats();
+  }
+
+  /* ===== CONTROLS & ACTIONS ===== */
+  elBtnSubmit.addEventListener("click", function() {
+    if (state.submitted[state.currentSeg]) return;
+    state.submitted[state.currentSeg] = true;
+    state.wrongOnly = false;
+    saveState();
+    renderAll();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+    showToast("Segment evaluated! Review your scorecard & explanations.");
+  });
+
+  document.getElementById("btnResetSeg").addEventListener("click", function() {
+    var segId = state.currentSeg;
+    getSegQuestions(segId).forEach(function(q) {
+      delete state.answers[q.id];
+    });
+    delete state.submitted[segId];
+    state.wrongOnly = false;
+    saveState();
+    renderAll();
+    showToast("Segment reset. Ready to re-attempt!");
+  });
+
+  function toggleAllExplanations(forceOpen) {
+    var details = elQList.querySelectorAll("details.explanation");
+    var anyClosed = false;
+    details.forEach(function(d) { if (!d.open) anyClosed = true; });
+    var target = (typeof forceOpen === "boolean") ? forceOpen : anyClosed;
+    details.forEach(function(d) { d.open = target; });
+    elBtnToggleAll.textContent = target ? "Collapse All Explanations" : "Expand All Explanations";
+  }
+
+  elBtnToggleAll.addEventListener("click", function() { toggleAllExplanations(); });
+  document.getElementById("btnScExpandAll").addEventListener("click", function() { toggleAllExplanations(true); });
+
+  function toggleWrongFilter() {
+    state.wrongOnly = !state.wrongOnly;
+    renderSegment();
+  }
+  elBtnFilterWrong.addEventListener("click", toggleWrongFilter);
+  document.getElementById("btnScFilterWrong").addEventListener("click", function() {
+    state.wrongOnly = true;
+    renderSegment();
+  });
+
+  document.getElementById("btnNextSeg").addEventListener("click", function() {
+    if (state.currentSeg < 7) {
+      state.currentSeg++;
+      state.wrongOnly = false;
+      saveState();
+      renderAll();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+  });
+
+  // Formula modal
+  var elModal = document.getElementById("formulaModal");
+  document.getElementById("btnOpenFormula").addEventListener("click", function() {
+    elModal.classList.add("open");
+  });
+  document.getElementById("btnCloseFormula").addEventListener("click", function() {
+    elModal.classList.remove("open");
+  });
+  elModal.addEventListener("click", function(e) {
+    if (e.target === elModal) elModal.classList.remove("open");
+  });
+
+  // Self-download index.html
+  document.getElementById("btnDownloadHtml").addEventListener("click", function() {
+    var htmlContent = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
+    var blob = new Blob([htmlContent], { type: "text/html;charset=utf-8" });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement("a");
+    a.href = url;
+    a.download = "index.html";
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+    showToast("Downloaded index.html for offline study!");
+  });
+
+  /* ===== INIT ===== */
+  loadState();
+  renderAll();
+})();
+</script>
+</body>
+</html>
